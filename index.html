@@ -659,7 +659,7 @@ h2,.price .pname,.terms h3,.price .amt{color:#111}
 <details><summary>What do you need from us?</summary><div class="ans">Four things: your WhatsApp business number, your services or projects with prices, where your leads come from, and one staff member as the point of contact. I handle the rest.</div></details>
 <details><summary>What if it does not work for us?</summary><div class="ans">That is exactly why the pilot exists. In 14 days we measure reply time and follow ups before and after. If they do not measurably improve, you do not continue, and you keep the report showing your numbers either way.</div></details>
 <details><summary>Which languages can it reply in?</summary><div class="ans">Telugu, Hindi, Marathi and English. The customer is answered in the language they write in, and your team sees a clear summary of every conversation.</div></details>
-<details><summary>How do I book a call with Sarvesh?</summary><div class="ans">Tap any Talk to Sarvesh button on this page. The booking assistant asks a few basic details and your preferred time, then schedules your appointment and saves your details automatically. Sarvesh will message you on WhatsApp to confirm. You can also write directly to +91 8096047347 on WhatsApp, or email sarvesh.workkk@gmail.com.</div></details>
+<details><summary>How do I book a call with Sarvesh?</summary><div class="ans">Tap any Talk to Sarvesh button on this page. The booking assistant asks a few basic details and your preferred time, then schedules your appointment and saves your details automatically. Sarvesh will contact you to confirm your time. You can also email sarvesh.workkk@gmail.com.</div></details>
 </div></section><div class="wrap"><div class="cta-final" id="audit">
 <p class="eyebrow">Book a call</p><h2>Book a free 20 minute Lead Leak Audit</h2>
 <p>I will look at how your enquiries are answered today, estimate what late replies and missed follow ups are costing you, and walk through this demo using your own business numbers. No pressure. If there is no leak, I will tell you plainly.</p>
@@ -667,8 +667,7 @@ h2,.price .pname,.terms h3,.price .amt{color:#111}
 <button class="btn btn-amber talk-open" type="button">Book my free audit</button>
 </div>
 <div class="contact-slots">
-<a class="slot" href="https://wa.me/918096047347" target="_blank" rel="noopener"><small>WhatsApp</small>+91 8096047347<br><span style="font-size:14px;color:#d9d5ff">ID @SarvesH7753</span></a>
-<a class="slot" href="tel:+918096047347"><small>Call</small>+91 8096047347</a>
+<button class="slot talk-open" type="button" style="cursor:pointer;font:inherit"><small>Book a call</small>Free 20 minute audit<br><span style="font-size:14px;color:#d9d5ff">Pick a date and time</span></button>
 <a class="slot" href="mailto:sarvesh.workkk@gmail.com"><small>Email</small>sarvesh.workkk@gmail.com</a>
 </div>
 <p style="font-size:14.5px;margin-top:18px">Any business type. Any city. Clients across India and remote clients worldwide. Agency partners welcome.</p>
@@ -676,7 +675,7 @@ h2,.price .pname,.terms h3,.price .amt{color:#111}
 
 <footer><div class="wrap">
 <span><b style="color:#fff">LeadSetu by Sarvesh.</b> Revenue Leak Fix for any business that gets enquiries, in any city.</span>
-<span>WhatsApp: <a href="https://wa.me/918096047347" target="_blank" rel="noopener">+91 8096047347</a> (ID @SarvesH7753) · Call: <a href="tel:+918096047347">+91 8096047347</a> · Email: <a href="mailto:sarvesh.workkk@gmail.com">sarvesh.workkk@gmail.com</a></span>
+<span>Email: <a href="mailto:sarvesh.workkk@gmail.com">sarvesh.workkk@gmail.com</a></span>
 <span>Demo businesses, chats and owner numbers on this page are samples. Calculator results are estimates, not guarantees.</span>
 </div></footer>
 
@@ -955,7 +954,7 @@ return "<!doctype html>\n<html lang='en'><head><meta charset='utf-8'>"+
 "<li>Messages go only to people who enquired first, with a clear opt out. Fully legal messaging only.</li>"+
 "<li>Continue only if reply time and follow ups measurably improve in the pilot.</li></ul>"+
 "<div class='contact'><h2 style='color:#fff;margin-top:0'>Book a free 20 minute Lead Leak Audit</h2>"+
-"<p>WhatsApp: <a href='https://wa.me/918096047347'>+91 8096047347</a> (ID @SarvesH7753)<br>Call: +91 8096047347<br>Email: <a href='mailto:sarvesh.workkk@gmail.com'>sarvesh.workkk@gmail.com</a></p>"+
+ "<p>Email: <a href='mailto:sarvesh.workkk@gmail.com'>sarvesh.workkk@gmail.com</a></p>"+
 "<p>Any business type. Any city. Clients across India and remote clients worldwide. Agency partners welcome.</p></div>"+
 "<p class='small'>LeadSetu by Sarvesh. Demo businesses and numbers shown in the full presentation are samples. Estimates are not guarantees.</p>"+
 "</body></html>";
@@ -1118,7 +1117,7 @@ var h=document.createElement("h3");h.textContent="Your appointment is scheduled"
 var when=document.createElement("p");when.className="when";
 when.textContent=fmtDateLong(lead.date)+" at "+lead.time+" IST with Sarvesh.";
 var p=document.createElement("p");
-p.textContent="Sarvesh will message you on WhatsApp to confirm your time. If you do not hear back within a few hours, tap the WhatsApp link below and press send. Your details are already filled in.";
+p.textContent="Sarvesh will contact you to confirm your time. If you do not hear back within a few hours, tap the email link below and press send. Your details are already filled in.";
 screen.appendChild(tick);screen.appendChild(h);screen.appendChild(when);screen.appendChild(p);
 var summary=document.createElement("div");summary.className="mini-summary";
 var rows=[["Name",lead.name],["Business",lead.business],["Need",lead.need]];
@@ -1134,8 +1133,8 @@ done.textContent="Done";done.onclick=closeBot;
 screen.appendChild(done);
 var links=document.createElement("div");links.className="small-links";
 var change=document.createElement("a");change.target="_blank";change.rel="noopener";
-change.href="https://wa.me/918096047347?text="+encodeURIComponent(leadLines().join("\n"));
-change.textContent="Send my details on WhatsApp for faster confirmation";
+change.href="mailto:sarvesh.workkk@gmail.com?subject="+encodeURIComponent("LeadSetu audit booking: "+lead.business)+"&body="+encodeURIComponent(leadLines().join("\n"));
+change.textContent="Email my details for faster confirmation";
 var again=document.createElement("button");again.type="button";again.textContent="Start again";
 again.onclick=openBot;
 links.appendChild(change);links.appendChild(again);
@@ -1147,11 +1146,11 @@ function showSaveFailed(){
 showBotScreen(function(screen){
 var h=document.createElement("h3");h.textContent="We could not save your details";
 var p=document.createElement("p");
-p.textContent="Your device looks offline, so your details have not been sent yet. Please check your internet connection and tap Try saving again, or tap below to send them on WhatsApp. Your details are already filled in the message, just press send.";
+p.textContent="Your device looks offline, so your details have not been sent yet. Please check your internet connection and tap Try saving again, or tap below to email them. Your details are already filled in, just press send.";
 screen.appendChild(h);screen.appendChild(p);
 var wa=document.createElement("a");wa.className="btn btn-amber done-btn";wa.target="_blank";wa.rel="noopener";
-wa.href="https://wa.me/918096047347?text="+encodeURIComponent(leadLines().join("\n"));
-wa.textContent="Send my details on WhatsApp";
+wa.href="mailto:sarvesh.workkk@gmail.com?subject="+encodeURIComponent("LeadSetu audit booking: "+lead.business)+"&body="+encodeURIComponent(leadLines().join("\n"));
+wa.textContent="Email my details";
 screen.appendChild(wa);
 var retry=document.createElement("button");retry.type="button";retry.className="btn btn-ghost done-btn";
 retry.textContent="Try saving again";
@@ -1188,9 +1187,9 @@ var body=params.toString();
    in any case, so waiting for it only produced false failure screens.
    The one real failure is a device that is offline before sending: then
    nothing was sent, so showing the failure screen and letting the person
-   retry or use WhatsApp is safe and creates no duplicate.
-   The success screen says Sarvesh will confirm on WhatsApp and keeps a
-   WhatsApp link with the full details, so a lead can still reach Sarvesh
+   retry or use email is safe and creates no duplicate.
+   The success screen says Sarvesh will confirm and keeps an
+   email link with the full details, so a lead can still reach Sarvesh
    even if saving ever truly fails. */
 if(navigator.onLine===false){botPosted=false;showSaveFailed();return;}
 var settled=false;
