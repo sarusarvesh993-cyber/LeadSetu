@@ -1,0 +1,1247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;650;750;850;900&display=swap" rel="stylesheet">
+<meta name="description" content="LeadSetu by Sarvesh. Revenue Leak Fix for any business that gets enquiries, in any city: every enquiry answered in under a minute, every lead tracked to sale, with a weekly owner report.">
+<link rel="icon" href="data:,">
+<title>LeadSetu by Sarvesh: Revenue Leak Fix Demo and Offer Sheet</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body,.chat,.bot-chat{scrollbar-width:none;-ms-overflow-style:none}
+html::-webkit-scrollbar,body::-webkit-scrollbar,.chat::-webkit-scrollbar,.bot-chat::-webkit-scrollbar{display:none;width:0;height:0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+:root{--bg:#0d0733;--ink:#ffffff;--muted:#d9d5ff;--soft:#bdb6f2;--coral:#ff6b7a;--pink:#f0529e;--purple:#8b5cf6;--glass:rgba(255,255,255,.08);--glass2:rgba(255,255,255,.12);--line:rgba(255,255,255,.18);--grad:linear-gradient(92deg,#ff7a59,#f0529e 55%,#8b5cf6)}
+body{margin:0;color:var(--ink);font-family:"Nunito","Segoe UI",system-ui,sans-serif;font-size:18px;line-height:1.65;padding-bottom:calc(max(env(safe-area-inset-bottom,0px),0px) + 84px);background:radial-gradient(900px 620px at 88% -5%,rgba(240,82,158,.5),transparent 62%),radial-gradient(820px 600px at 105% 38%,rgba(255,122,89,.38),transparent 60%),radial-gradient(760px 560px at -12% 30%,rgba(99,62,230,.55),transparent 62%),linear-gradient(160deg,#0a0528 0%,#150a45 48%,#1d0b4a 100%);background-attachment:fixed;overflow-x:hidden}
+a{color:#ff9db0}
+button{font:inherit;cursor:pointer;min-height:48px}
+input,textarea{font:inherit}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.12;margin:0;font-weight:900;letter-spacing:-.01em}
+h2{font-size:clamp(34px,4.4vw,52px);max-width:18em}
+h3{font-size:23px;line-height:1.25}
+p{margin:0}
+.lead{color:var(--muted);font-size:clamp(18px,2vw,21px);max-width:42em;font-weight:650}
+section{padding:76px 0 26px;scroll-margin-top:92px}
+.eyebrow{display:inline-block;color:#ffd7de;background:rgba(240,82,158,.18);border:1px solid rgba(255,157,176,.45);border-radius:999px;padding:6px 16px;font-weight:850;font-size:15px;margin-bottom:16px}
+.sample-tag{display:inline-block;background:rgba(255,255,255,.14);color:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:14.5px;font-weight:800}
+.subhead{font-size:clamp(26px,3vw,34px);margin:56px 0 8px}
+.subhead:first-of-type{margin-top:34px}
+nav{position:sticky;top:0;z-index:60;background:rgba(13,7,51,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:11px;font-size:27px;font-weight:900;color:#fff;text-decoration:none;margin-right:26px;line-height:1}
+.logo-mark{width:40px;height:40px;border-radius:13px;background:var(--grad);display:grid;place-items:center;color:#fff;font-size:22px;font-weight:900;flex:none;box-shadow:0 8px 22px rgba(240,82,158,.45)}
+nav a.link{color:var(--muted);text-decoration:none;font-weight:800;font-size:17px;padding:10px 14px;border-radius:999px}
+nav a.link:hover{color:#fff;background:rgba(255,255,255,.1)}
+nav .cta{margin-left:auto;background:var(--grad);color:#fff;border:0;border-radius:999px;padding:13px 26px;font-weight:900;font-size:16.5px;box-shadow:0 10px 26px rgba(240,82,158,.45)}
+.hero{padding:52px 0 30px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:34px 44px;align-items:center}
+@media(max-width:1020px){.hero-grid{grid-template-columns:1fr;gap:34px}}
+.pill{display:inline-block;background:rgba(139,92,246,.22);border:1px solid rgba(196,181,253,.55);color:#e9e4ff;border-radius:999px;padding:8px 18px;font-weight:800;font-size:15.5px}
+.hero h1{font-size:clamp(42px,5.6vw,72px);margin-top:22px;line-height:1.06}
+.hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .plain{margin-top:20px;font-size:clamp(19px,2.2vw,23px);font-weight:700;color:var(--muted);max-width:30em}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:16px 32px;font-weight:900;font-size:18px;text-decoration:none;border-radius:999px;border:2px solid transparent}
+.btn-amber{background:var(--grad);color:#fff;box-shadow:0 14px 32px rgba(240,82,158,.45)}
+.btn-amber:hover{filter:brightness(1.08)}
+.btn-ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.steps-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:38px;max-width:680px}
+.step-chip{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:14px 14px 12px;position:relative}
+.step-chip b{display:block;font-size:16.5px;line-height:1.3}
+.step-chip span{color:var(--soft);font-size:14px;font-weight:750}
+.step-chip:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);color:#ff9db0;font-weight:900;z-index:2}
+@media(max-width:640px){.steps-strip{grid-template-columns:1fr 1fr}.step-chip:nth-child(2)::after{display:none}}
+.hero-visual{position:relative;padding:6px 0}
+@media(max-width:1020px){.hero-visual{padding:0}}
+.bubble-shape{position:absolute;border-radius:50%;pointer-events:none}
+.bs1{width:120px;height:120px;right:2%;top:-24px;background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.75),rgba(255,122,89,.55) 45%,rgba(240,82,158,.25) 75%,transparent);opacity:.85}
+.bs2{width:64px;height:64px;left:0;bottom:12%;background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.8),rgba(139,92,246,.6) 55%,transparent);opacity:.8}
+.bs3{width:34px;height:34px;left:8%;top:4%;background:radial-gradient(circle at 32% 30%,#fff,rgba(255,107,122,.8) 60%,transparent)}
+.hero-phone{background:#f7f5ff;color:#1b1440;border-radius:42px;padding:14px;max-width:332px;margin:0 auto;box-shadow:0 34px 80px rgba(0,0,0,.5),0 0 0 3px rgba(255,255,255,.25);position:relative;z-index:2}
+.hp-head{display:flex;align-items:center;gap:11px;padding:8px 8px 14px}
+.hp-head .logo-mark{width:38px;height:38px;border-radius:12px;font-size:20px}
+.hp-head b{font-size:17px;display:block;line-height:1.2}
+.hp-head span{color:#4c4680;font-size:13.5px;font-weight:750}
+.hp-head span i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22c55e;margin-right:5px}
+.hp-chat{display:flex;flex-direction:column;gap:10px;padding:4px 4px 8px}
+.hp-msg{max-width:86%;padding:12px 15px;border-radius:20px;font-size:15.5px;line-height:1.45;font-weight:650}
+.hp-msg.cust{align-self:flex-start;margin-left:30px;background:#fff;border-bottom-left-radius:6px;box-shadow:0 3px 12px rgba(27,20,64,.08)}
+.hp-msg.bot{align-self:flex-end;margin-right:30px;background:linear-gradient(120deg,#8b5cf6,#f0529e);color:#fff;border-bottom-right-radius:6px}
+.hp-sched{margin:0 26px;background:var(--grad);color:#fff;border-radius:20px;padding:16px 18px;display:flex;gap:13px;align-items:center}
+.hp-sched .tick{width:40px;height:40px;flex:none;border:2.5px solid #fff;border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:900}
+.hp-sched b{display:block;font-size:16.5px;line-height:1.3}
+.hp-sched span{font-size:14px;font-weight:700;opacity:.95}
+.hp-sample{text-align:center;color:#6a64a0;font-size:13px;font-weight:800;padding:4px 0 2px}
+.float-card{position:absolute;z-index:3;background:rgba(255,255,255,.94);color:#1b1440;border-radius:20px;padding:11px 14px;display:flex;align-items:center;gap:10px;font-weight:900;font-size:15px;box-shadow:0 18px 44px rgba(0,0,0,.4);width:196px;line-height:1.3}
+.float-card small{display:block;color:#5b5590;font-size:13.5px;font-weight:750}
+.float-card .ic{width:38px;height:38px;flex:none;border-radius:14px;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:20px;font-weight:900}
+.fc1{left:-52px;top:10%}
+.fc2{right:-52px;top:36%}
+.fc3{left:-52px;bottom:7%}
+@media(max-width:1020px){.float-card{position:static;max-width:none;flex:1;min-width:150px}.float-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;justify-content:center}}
+@media(min-width:1021px){.float-row{display:contents}}
+.demo-panel{margin-top:30px;background:var(--glass);border:1px solid var(--line);border-radius:32px;padding:30px;backdrop-filter:blur(10px)}
+.demo-head{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.demo-head p{color:var(--muted);font-weight:700;font-size:17px}
+.niche-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.niche{background:rgba(255,255,255,.07);border:2px solid var(--line);border-radius:20px;color:#fff;padding:18px 10px;font-weight:900;font-size:19px}
+.niche[aria-pressed="true"]{background:var(--grad);border-color:transparent;box-shadow:0 12px 28px rgba(240,82,158,.4)}
+.example-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.ex-chip{background:rgba(255,255,255,.07);border:2px solid var(--line);border-radius:999px;color:var(--muted);padding:10px 20px;font-weight:850;font-size:15.5px;min-height:48px}
+.ex-chip[aria-pressed="true"]{background:#fff;color:#1b1440;border-color:#fff}
+.demo-grid{display:grid;grid-template-columns:370px 1fr;gap:24px;margin-top:24px;align-items:start}
+@media(max-width:860px){.demo-grid{grid-template-columns:1fr}}
+.phone{background:#f7f5ff;color:#1b1440;border-radius:34px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.phone-head{background:#fff;padding:15px 18px;display:flex;align-items:center;gap:12px}
+.avatar{width:46px;height:46px;border-radius:15px;background:var(--grad);display:grid;place-items:center;font-weight:900;font-size:20px;color:#fff;flex:none}
+.phone-head .bname{font-weight:900;font-size:17.5px;line-height:1.2}
+.phone-head .bstat{color:#4c4680;font-size:13.5px;font-weight:750}
+.phone-head .clock{margin-left:auto;color:#6a64a0;font-size:13px;font-weight:800;text-align:right}
+.chat{background:#efeafd;padding:16px 14px;height:350px;overflow-y:auto;display:flex;flex-direction:column;gap:9px}
+.sys-note{align-self:center;background:#1b1440;color:#fff;font-size:13px;font-weight:800;padding:6px 14px;border-radius:999px;text-align:center}
+.bubble{max-width:87%;padding:11px 15px;border-radius:20px;font-size:16px;line-height:1.5;animation:pop .28s ease;white-space:pre-line;word-wrap:break-word;font-weight:650}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.bubble .t{display:block;text-align:right;font-size:11.5px;opacity:.7;margin-top:4px}
+.bubble.cust{align-self:flex-start;background:#fff;border-bottom-left-radius:6px}
+.bubble.bot{align-self:flex-end;background:linear-gradient(120deg,#8b5cf6,#f0529e);color:#fff;border-bottom-right-radius:6px}
+.typing{align-self:flex-end;background:#f0529e;padding:14px 17px;border-radius:20px;display:flex;gap:5px}
+.typing i{width:8px;height:8px;border-radius:50%;background:#fff;animation:blink 1s infinite}
+.typing i:nth-child(2){animation-delay:.18s}.typing i:nth-child(3){animation-delay:.36s}
+@keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}
+.options{padding:13px 14px;background:#fff;display:flex;flex-wrap:wrap;gap:9px;min-height:66px;align-items:center}
+.options .hint{color:#5b5590;font-size:15px;font-weight:750}
+.opt{background:#efeafd;border:2px solid #c9c2f5;color:#1b1440;border-radius:999px;padding:11px 19px;font-weight:900;font-size:15.5px;min-height:48px}
+.opt:hover{background:#1b1440;color:#fff}
+.demo-controls{display:flex;gap:11px;margin-top:16px;flex-wrap:wrap}
+.demo-controls .btn{flex:1;padding:15px 8px;font-size:16.5px;min-width:110px}
+.side-stack{display:grid;gap:16px}
+.panel{background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:26px;padding:24px}
+.panel h3{font-size:21px;margin-bottom:3px}
+.panel .sub{color:var(--soft);font-size:15px;margin-bottom:15px;font-weight:700}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+@media(max-width:520px){.vs{grid-template-columns:1fr}}
+.vs-card{padding:18px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.vs-card.good{background:linear-gradient(130deg,rgba(139,92,246,.4),rgba(240,82,158,.35));border-color:rgba(255,157,176,.5)}
+.vs-card .who2{font-size:14.5px;font-weight:900}
+.vs-card.bad .who2{color:var(--soft)}.vs-card.good .who2{color:#ffd7de}
+.vs-card .time{font-size:30px;font-weight:900;margin:3px 0}
+.vs-card p{font-size:15px;line-height:1.55;color:var(--muted)}
+.bar-track{height:9px;background:rgba(255,255,255,.16);border-radius:99px;margin-top:12px;overflow:hidden}
+.bar-fill{height:100%;width:0;transition:width 1s ease;border-radius:99px}
+.bad .bar-fill{background:#8f88c9}.good .bar-fill{background:var(--grad)}
+.crm{display:grid;gap:9px}
+.crm-col{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:16px;padding:10px 14px;display:flex;align-items:center;gap:13px;min-height:52px}
+.crm-col.active{background:rgba(240,82,158,.22);border-color:rgba(255,157,176,.6)}
+.crm-col h4{margin:0;font-size:14.5px;color:var(--soft);flex:0 0 128px;line-height:1.3;font-weight:900}
+.crm-col.active h4{color:#ffd7de}
+.lead-card{background:#fff;color:#1b1440;border-radius:13px;padding:9px 13px;font-size:14px;animation:pop .35s ease;flex:1;font-weight:700}
+.lead-card span{color:#5b5590}
+.lead-card .src{color:#d63d6e;font-weight:900}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
+@media(max-width:560px){.dash{grid-template-columns:1fr 1fr}}
+.tile{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:18px;padding:16px}
+.tile .num{font-size:31px;font-weight:900}
+.tile .num.flash{animation:flash .7s ease}
+@keyframes flash{0%{color:#ff9db0;transform:scale(1.12)}100%{}}
+.tile .lab{color:var(--soft);font-size:13.5px;font-weight:800;line-height:1.35}
+.result-note{margin-top:15px;background:linear-gradient(130deg,rgba(139,92,246,.4),rgba(240,82,158,.32));border:1px solid rgba(255,157,176,.5);border-radius:20px;padding:19px;display:none}
+.result-note.show{display:block}
+.result-note p{font-size:16.5px;margin-bottom:13px;color:#fff}
+.result-note b{color:#ffd7de}
+.account{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+@media(max-width:860px){.account{grid-template-columns:1fr}}
+.account-card,.svc-card,.why-card,.step,.ba-col,.price,.terms,.about,details{background:var(--glass);border:1px solid var(--line);border-radius:28px}
+.account-card{padding:28px}
+.account-card h3{margin-bottom:9px;font-size:25px}
+.account-card p{color:var(--muted);font-size:17px}
+.account-card .num{width:52px;height:52px;border-radius:17px;background:var(--grad);display:grid;place-items:center;color:#fff;font-weight:900;font-size:21px;margin-bottom:16px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:26px}
+@media(max-width:1020px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.steps{grid-template-columns:1fr}}
+.step{padding:24px}
+.step .n{width:46px;height:46px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:21px;font-weight:900;margin-bottom:14px}
+.step p{color:var(--muted);font-size:16px;margin-top:7px}
+.langs{display:flex;flex-wrap:wrap;gap:11px;margin-top:24px}
+.langs span{background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-weight:900;font-size:16px}
+.langs span small{color:var(--soft);font-weight:700}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+@media(max-width:760px){.ba{grid-template-columns:1fr}}
+.ba-col{padding:28px}
+.ba-col.after{background:linear-gradient(140deg,rgba(139,92,246,.38),rgba(240,82,158,.3));border-color:rgba(255,157,176,.55)}
+.ba-col h3{margin-bottom:14px;font-size:26px}
+.ba-col ul{margin:0;padding:0;list-style:none}
+.ba-col li{padding:12px 0;border-top:1px solid var(--line);color:var(--muted);font-size:17px;display:flex;gap:12px}
+.ba-col li:first-of-type{border-top:0}
+.ba-col li b{color:#fff}
+.mark{flex:none;font-weight:900}
+.before .mark{color:#8f88c9}.after .mark{color:#7ef0b2}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px;align-items:start}
+@media(max-width:860px){.calc{grid-template-columns:1fr}}
+.calc-inputs{background:var(--glass);border:1px solid var(--line);border-radius:28px;padding:28px}
+.field{margin-bottom:22px}
+.field:last-child{margin-bottom:4px}
+.field label{display:flex;justify-content:space-between;gap:12px;font-weight:850;font-size:17px;margin-bottom:8px}
+.field label output{color:#ff9db0;font-weight:900;white-space:nowrap}
+.field input[type=range]{width:100%;accent-color:#f0529e;height:38px;margin:0}
+.field .note{color:var(--soft);font-size:14.5px;font-weight:700}
+.calc-out{background:linear-gradient(145deg,rgba(99,62,230,.5),rgba(240,82,158,.38));border:1px solid rgba(255,157,176,.5);border-radius:28px;padding:28px}
+.verdict{font-size:24px;font-weight:900;line-height:1.4}
+.verdict .hl{color:#ffd7de}
+.out-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.out-tile{background:rgba(13,7,51,.35);border:1px solid var(--line);border-radius:18px;padding:17px}
+.out-tile .num{font-size:clamp(26px,5vw,35px);font-weight:900;color:#fff}
+.out-tile .lab{color:var(--muted);font-size:14px;line-height:1.4;font-weight:700}
+.formula{margin-top:17px;color:var(--muted);font-size:15.5px;background:rgba(13,7,51,.35);border:1px solid var(--line);border-radius:18px;padding:16px 18px;line-height:1.7}
+.formula b{color:#fff}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:26px}
+@media(max-width:760px){.svc{grid-template-columns:1fr}}
+.svc-card{padding:28px}
+.svc-card h3{font-size:24px}
+.svc-card p{color:var(--muted);font-size:17px;margin-top:8px}
+.svc-card .for{margin-top:14px;color:#ff9db0;font-weight:900;font-size:15px}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+@media(max-width:860px){.why-grid{grid-template-columns:1fr}}
+.why-card{padding:28px}
+.why-card h3{font-size:26px}
+.why-card p{color:var(--muted);font-size:17px;margin-top:10px}
+.why-card ul{margin:14px 0 0;padding:0;list-style:none}
+.why-card li{padding:11px 0;border-top:1px solid var(--line);color:var(--muted);font-size:17px;display:flex;gap:11px}
+.why-card li::before{content:"✓";color:#7ef0b2;font-weight:900;flex:none}
+.why-card li b{color:#fff}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}
+@media(max-width:900px){.price-grid{grid-template-columns:1fr}}
+.price{padding:30px;display:flex;flex-direction:column;position:relative}
+.price.featured{background:linear-gradient(150deg,rgba(99,62,230,.55),rgba(240,82,158,.42));border-color:rgba(255,157,176,.65);box-shadow:0 24px 54px rgba(240,82,158,.3)}
+.price .badge{position:absolute;top:-17px;left:24px;background:var(--grad);color:#fff;font-weight:900;font-size:14px;padding:7px 18px;border-radius:999px}
+.price .pname{font-weight:900;font-size:25px}
+.price .pfor{color:var(--soft);font-size:15.5px;margin-top:4px;font-weight:750}
+.price.featured .pfor{color:#e9e4ff}
+.price .amt{font-size:43px;font-weight:900;margin:18px 0 2px}
+.price .amt small{font-size:16px;font-weight:750;color:var(--soft)}
+.price.featured .amt small{color:#e9e4ff}
+.price .plus{color:#ff9db0;font-weight:900}
+.price ul{list-style:none;margin:18px 0 0;padding:0;flex:1}
+.price li{padding:11px 0;border-top:1px solid var(--line);color:var(--muted);font-size:16px;display:flex;gap:11px}
+.price li::before{content:"✓";color:#7ef0b2;font-weight:900;flex:none}
+.terms{margin-top:18px;padding:26px 28px}
+.terms h3{margin-bottom:11px;font-size:24px}
+.terms ul{margin:0;padding-left:22px;color:var(--muted);font-size:17px}
+.terms li{margin:8px 0}
+.terms b{color:#fff}
+.agency-band{margin-top:16px;border:1px solid rgba(255,157,176,.5);background:rgba(240,82,158,.16);border-radius:26px;padding:24px 26px;display:flex;flex-wrap:wrap;gap:14px 36px;align-items:center}
+.agency-band .amt{font-size:24px;font-weight:900}
+.agency-band p{color:var(--muted);font-size:16px}
+.about{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;margin-top:28px;padding:32px}
+@media(max-width:640px){.about{grid-template-columns:1fr}}
+.about .face{width:118px;height:118px;border-radius:36px;background:var(--grad);display:grid;place-items:center;font-size:56px;font-weight:900;color:#fff;box-shadow:0 18px 40px rgba(240,82,158,.4)}
+.about h3{font-size:28px}
+.about p{color:var(--muted);margin-top:11px;max-width:46em;font-size:17.5px}
+.about p b{color:#fff}
+.skill-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.skill-chips span{background:rgba(255,255,255,.09);border:1px solid var(--line);border-radius:999px;padding:9px 17px;font-weight:850;font-size:15px}
+details{margin-top:13px;overflow:hidden}
+summary{padding:21px 24px;font-weight:900;cursor:pointer;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:#ff9db0;font-size:28px;font-weight:900;flex:none}
+details[open] summary::after{content:"-"}
+details .ans{padding:0 24px 22px;color:var(--muted);font-size:17px;max-width:52em}
+.cta-final{margin:70px 0 46px;background:linear-gradient(140deg,rgba(99,62,230,.6),rgba(240,82,158,.45));border:1px solid rgba(255,157,176,.6);border-radius:36px;padding:clamp(32px,5vw,56px);text-align:center}
+.cta-final h2{margin:0 auto;max-width:16em}
+.cta-final p{color:#e9e4ff;margin:16px auto 0;max-width:42em;font-size:18px;font-weight:650}
+.cta-final .eyebrow{background:rgba(255,255,255,.16)}
+.contact-slots{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px;justify-content:center}
+.slot{border:2px solid rgba(255,255,255,.45);border-radius:22px;padding:17px 26px;font-weight:900;background:rgba(13,7,51,.3);min-width:230px;color:#fff;text-decoration:none;font-size:17.5px;text-align:left}
+.slot:hover{background:rgba(255,255,255,.16)}
+.slot small{display:block;font-weight:900;color:#ffd7de;font-size:13.5px;margin-bottom:4px}
+footer{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--muted);font-size:16px;background:rgba(10,5,40,.55)}
+footer .wrap{display:grid;gap:10px}
+footer a{font-weight:900;text-decoration:none}
+.float-talk{position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),0px));z-index:70;background:var(--grad);color:#fff;border:0;border-radius:999px;padding:16px 28px;font-weight:900;font-size:16.5px;box-shadow:0 16px 38px rgba(240,82,158,.5)}
+.print-bar{display:none}
+body.print-mode nav,body.print-mode section:not(#offer),body.print-mode .hero,body.print-mode footer,body.print-mode .no-print,body.print-mode .cta-final,body.print-mode .float-talk{display:none!important}
+body.print-mode section{padding-top:10px}
+body.print-mode .print-bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:var(--glass);border:1px solid var(--line);border-radius:24px;padding:18px 20px;margin-bottom:22px}
+.print-bar p{color:var(--muted);font-size:16px;flex:1;min-width:220px}
+.offer-head{display:none}
+body.print-mode .offer-head{display:block;margin:22px 0 6px}
+.bot-overlay{position:fixed;inset:0;background:rgba(8,4,36,.78);backdrop-filter:blur(6px);z-index:100;display:none;align-items:flex-end;justify-content:center;padding:14px}
+.bot-overlay.open{display:flex}
+@media(min-width:700px){.bot-overlay{align-items:center}}
+.bot-panel{background:#17104a;border:1px solid rgba(255,157,176,.45);border-radius:32px;width:100%;max-width:580px;max-height:92vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 34px 90px rgba(0,0,0,.55)}
+.bot-head{background:linear-gradient(120deg,rgba(99,62,230,.75),rgba(240,82,158,.65));padding:18px 20px;display:flex;gap:13px;align-items:center;color:#fff}
+.bot-head .bname{font-weight:900;font-size:19px;line-height:1.25}
+.bot-head .bstat{color:#e9e4ff;font-size:14.5px;font-weight:700}
+.bot-close{margin-left:auto;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.6);border-radius:999px;color:#fff;padding:9px 18px;font-weight:900}
+.bot-progress{height:7px;background:rgba(255,255,255,.15)}
+.bot-progress i{display:block;height:100%;background:var(--grad);width:0;transition:width .3s ease}
+.bot-chat{padding:18px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;min-height:260px}
+.bot-msg{max-width:88%;padding:13px 17px;border-radius:21px;font-size:17px;line-height:1.55;animation:pop .25s ease;white-space:pre-line;font-weight:650}
+.bot-msg.bot{align-self:flex-start;background:rgba(255,255,255,.1);border:1px solid var(--line);color:#fff;border-bottom-left-radius:7px}
+.bot-msg.user{align-self:flex-end;background:linear-gradient(120deg,#8b5cf6,#f0529e);color:#fff;font-weight:800;border-bottom-right-radius:7px}
+.bot-msg.err{align-self:flex-start;background:rgba(255,107,122,.22);color:#ffd7de}
+.bot-msg.status{align-self:stretch;background:rgba(255,255,255,.08);color:var(--muted);font-weight:700}
+.bot-msg.status.ok{background:rgba(34,197,94,.2);color:#b7f4cd}
+.bot-msg.status.failed{background:rgba(255,107,122,.22);color:#ffd7de}
+.summary-card{align-self:stretch;background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:22px;padding:19px}
+.summary-card h3{font-size:20px;margin-bottom:10px}
+.summary-card dl{margin:0;display:grid;grid-template-columns:130px 1fr;gap:7px 14px;font-size:15.5px}
+.summary-card dt{color:var(--soft);font-weight:800}
+.summary-card dd{margin:0;font-weight:700;word-wrap:break-word}
+.bot-actions{display:grid;gap:10px;margin-top:14px}
+.bot-actions .btn{width:100%}
+.bot-screen{align-self:stretch;text-align:center;padding:30px 8px 18px}
+.bot-screen .tick{width:90px;height:90px;margin:0 auto 22px;background:var(--grad);border-radius:50%;box-shadow:0 18px 42px rgba(240,82,158,.5);color:#fff;display:grid;place-items:center;font-size:46px;font-weight:900;line-height:1}
+.bot-screen h3{font-size:31px;margin-bottom:12px}
+.bot-screen .when{font-size:19.5px;font-weight:900;color:#ff9db0;margin-bottom:10px}
+.bot-screen p{color:var(--muted);font-size:17px;max-width:26em;margin:0 auto 10px}
+.bot-screen .mini-summary{margin:18px auto 4px;max-width:420px;text-align:left;background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:20px;padding:16px 18px}
+.bot-screen .mini-summary dl{margin:0;display:grid;grid-template-columns:92px 1fr;gap:6px 12px;font-size:15.5px}
+.bot-screen .mini-summary dt{color:var(--soft);font-weight:800}
+.bot-screen .mini-summary dd{margin:0;font-weight:700;word-wrap:break-word}
+.bot-screen .done-btn{width:100%;max-width:420px;margin-top:20px}
+.bot-screen .small-links{margin-top:16px;display:grid;gap:8px;justify-items:center}
+.bot-screen .small-links a,.bot-screen .small-links button{color:#ff9db0;font-size:15px;font-weight:900;background:none;border:0;padding:4px 8px;min-height:36px;text-decoration:underline;text-underline-offset:3px}
+.bot-screen .spinner{width:52px;height:52px;margin:12px auto 20px;border-radius:50%;border:6px solid rgba(255,255,255,.2);border-top-color:#f0529e;animation:botspin .8s linear infinite}
+@keyframes botspin{to{transform:rotate(360deg)}}
+.bot-input{border-top:1px solid var(--line);padding:16px 17px calc(16px + max(env(safe-area-inset-bottom,0px),0px));background:rgba(255,255,255,.05)}
+.bot-chips{display:flex;flex-wrap:wrap;gap:10px}
+.bot-chip{background:rgba(255,255,255,.09);border:2px solid var(--line);border-radius:999px;color:#fff;padding:12px 20px;font-weight:900;font-size:16px}
+.bot-chip:hover{background:#fff;color:#1b1440}
+.bot-row{display:flex;gap:10px}
+.bot-row input,.bot-row textarea{flex:1;background:#fff;border:2px solid transparent;border-radius:17px;color:#1b1440;padding:14px 16px;font-size:17px;min-height:54px;min-width:0}
+.bot-row textarea{resize:vertical;min-height:66px}
+.bot-row input:focus,.bot-row textarea:focus{outline:3px solid #f0529e;outline-offset:1px}
+.consent{color:var(--soft);font-size:14px;margin-top:11px;font-weight:700}
+@media(max-width:700px){
+.wrap{padding:0 16px}
+nav a.link{display:none}
+.brand{font-size:23px;margin-right:8px}
+.logo-mark{width:36px;height:36px}
+nav .cta{padding:11px 18px;font-size:15px}
+.hero{padding:18px 0 10px}.pill{font-size:14px;padding:6px 14px}
+.hero h1{font-size:34px;margin-top:14px}
+.hero .plain{font-size:17.5px;margin-top:12px}.hero-ctas{margin-top:18px}
+.hero-ctas .btn{flex:1;padding:14px 10px;font-size:16.5px}
+.steps-strip{margin-top:20px;gap:8px}.step-chip{padding:10px 12px}.step-chip b{font-size:15px}.float-talk{display:none}.hero-grid{gap:22px}
+.demo-panel{padding:18px;border-radius:26px}
+.niche{font-size:16px;padding:16px 4px;border-radius:16px}
+.ex-chip{padding:9px 14px;font-size:14px}
+.chat{height:310px}
+.crm-col h4{flex-basis:104px}
+.float-talk{padding:13px 20px;font-size:15px;right:12px}
+section{padding:54px 0 18px}
+.about{padding:24px}
+.slot{min-width:0;width:100%}
+.summary-card dl{grid-template-columns:104px 1fr}
+}
+@media print{
+body{background:#fff;color:#111;padding-bottom:0}
+nav,.hero,section:not(#offer),footer,.no-print,.print-bar,.cta-final,.float-talk,.bot-overlay{display:none!important}
+#offer{padding:0}
+.offer-head{display:block!important;margin:0 0 6px}
+h2,.price .pname,.terms h3,.price .amt{color:#111}
+.lead,.price li,.terms ul,.price .pfor,.agency-band p{color:#333}
+.price,.terms,.agency-band{background:#fff;box-shadow:none;border:1px solid #999}
+.price,.terms,.agency-band{break-inside:avoid}
+.eyebrow{background:#fff;color:#111;border-color:#999}
+}
+</style>
+</head>
+<body>
+<nav aria-label="Page sections"><div class="wrap">
+<a class="brand" href="#top"><span class="logo-mark" aria-hidden="true">S</span>LeadSetu</a>
+<a class="link" href="#demo">Demo</a><a class="link" href="#offer">Price</a><a class="link" href="#about">About</a>
+<button class="cta talk-open" type="button">Talk to Sarvesh</button>
+</div></nav>
+<header class="hero" id="top"><div class="wrap"><div class="hero-grid">
+<div>
+<p class="pill">For any business that gets enquiries, in any city</p>
+<h1>Every enquiry answered in under a minute. <span class="grad">Every lead tracked to sale.</span></h1>
+<p class="plain">A customer asks. LeadSetu replies fast, books the appointment, and sends you the lead. Whatever you sell, and wherever your business is.</p>
+<div class="hero-ctas">
+<a class="btn btn-amber" href="#demo" id="tryDemoBtn">Try the demo</a>
+<button class="btn btn-ghost talk-open" type="button">Talk to Sarvesh</button>
+</div>
+<div class="steps-strip" aria-label="How LeadSetu works in four steps">
+<div class="step-chip"><span>Step 1</span><b>Customer asks</b></div>
+<div class="step-chip"><span>Step 2</span><b>Fast reply</b></div>
+<div class="step-chip"><span>Step 3</span><b>Appointment booked</b></div>
+<div class="step-chip"><span>Step 4</span><b>Lead sent to you</b></div>
+</div>
+</div>
+<div class="hero-visual">
+<span class="bubble-shape bs1" aria-hidden="true"></span>
+<span class="bubble-shape bs2" aria-hidden="true"></span>
+<span class="bubble-shape bs3" aria-hidden="true"></span>
+<div class="hero-phone" aria-label="Sample chat showing an appointment being booked">
+<div class="hp-head"><span class="logo-mark" aria-hidden="true">S</span><div><b>LeadSetu</b><span><i></i>Online. Replies fast.</span></div></div>
+<div class="hp-chat">
+<div class="hp-msg cust">Hi, saw your 2BHK post. What is the price?</div>
+<div class="hp-msg bot">Hello. Thank you for asking. Which area are you looking in?</div>
+<div class="hp-msg cust">Can I visit on Saturday?</div>
+<div class="hp-msg bot">Yes. I have booked Saturday 11 AM for you.</div>
+<div class="hp-sched"><span class="tick" aria-hidden="true">✓</span><div><b>Your appointment is scheduled</b><span>Saturday 11 AM. Reminder will be sent.</span></div></div>
+<p class="hp-sample">Sample chat</p>
+</div>
+</div>
+<div class="float-row">
+<div class="float-card fc1"><span class="ic" aria-hidden="true">⚡</span><div>Replied fast<small>Under a minute, sample</small></div></div>
+<div class="float-card fc2"><span class="ic" aria-hidden="true">▦</span><div>Lead saved to sheet<small>With name and need</small></div></div>
+<div class="float-card fc3"><span class="ic" aria-hidden="true">✉</span><div>Email sent to you<small>So you never miss a lead</small></div></div>
+</div>
+</div>
+</div></div></header>
+<section id="demo-sec" style="padding-top:44px"><div class="wrap"><p class="eyebrow">Live demo</p><h2>See how it works</h2><p class="lead" style="margin-top:14px">Three examples to show how it works. Your business can be any type, in any city. The same system is set up with your questions, your prices and your timings.</p><div class="demo-panel" id="demo">
+<div class="demo-head"><p>Pick an example. Press Play demo, or tap the answers yourself.</p><span class="sample-tag">Sample businesses and data</span></div>
+<div class="niche-row" role="group" aria-label="Choose a demo example">
+<button class="niche" data-niche="realestate" aria-pressed="true" type="button">Real Estate</button>
+<button class="niche" data-niche="coaching" aria-pressed="false" type="button">Coaching</button>
+<button class="niche" data-niche="clinic" aria-pressed="false" type="button">Clinic</button>
+</div>
+<div class="example-row" id="exampleRow" role="group" aria-label="Choose demo example"></div>
+<div class="demo-grid">
+<div>
+<div class="phone" aria-label="WhatsApp chat demo">
+<div class="phone-head">
+<div class="avatar" id="bizAvatar">G</div>
+<div><div class="bname" id="bizName">GreenNest Realty</div>
+<div class="bstat">Online. Replies at once.</div></div>
+<div class="clock" id="bizClock">10:47 PM<br><span style="font-weight:600">Sunday</span></div>
+</div>
+<div class="chat" id="chat" aria-live="polite"></div>
+<div class="options" id="options"><span class="hint">Press Play demo, or tap answers yourself.</span></div>
+</div>
+<div class="demo-controls">
+<button class="btn btn-amber" id="playBtn" type="button">Play demo</button>
+<button class="btn btn-ghost" id="stepBtn" type="button">Tap answers</button>
+<button class="btn btn-ghost" id="resetBtn" type="button">Restart</button>
+</div>
+</div>
+<div class="side-stack">
+<div class="panel">
+<h3>Reply time difference</h3>
+<p class="sub">Illustrative example, like the chat beside this panel.</p>
+<div class="vs">
+<div class="vs-card bad"><div class="who2">Without LeadSetu</div><div class="time">3 hrs 12 min</div><p>Seen next morning. The customer has spoken to competitors.</p><div class="bar-track"><div class="bar-fill" id="barBad"></div></div></div>
+<div class="vs-card good"><div class="who2">With LeadSetu</div><div class="time">38 seconds</div><p>Reply sent, questions asked, time booked.</p><div class="bar-track"><div class="bar-fill" id="barGood"></div></div></div>
+</div>
+</div>
+<div class="panel">
+<h3>Lead tracking board</h3>
+<p class="sub">The same lead, always in one clear stage.</p>
+<div class="crm" id="crm">
+<div class="crm-col" data-stage="0"><h4>New</h4><div class="slot-body"></div></div>
+<div class="crm-col" data-stage="1"><h4>Contacted</h4><div class="slot-body"></div></div>
+<div class="crm-col" data-stage="2"><h4 id="stage2Name">Visit Booked</h4><div class="slot-body"></div></div>
+<div class="crm-col" data-stage="3"><h4>Negotiation</h4><div class="slot-body"></div></div>
+<div class="crm-col" data-stage="4"><h4>Won</h4><div class="slot-body"></div></div>
+</div>
+<div class="result-note" id="resultNote"><p id="resultText"></p>
+<button class="btn btn-amber" id="resultBtn" type="button" style="padding:11px 18px;font-size:15px"></button></div>
+</div>
+<div class="panel">
+<h3>Owner view, every morning</h3>
+<p class="sub">Sample numbers. They update as the demo lead moves.</p>
+<div class="dash">
+<div class="tile"><div class="num" id="dLeads">41</div><div class="lab">Leads today</div></div>
+<div class="tile"><div class="num" id="dResp">Waiting</div><div class="lab">Median first reply</div></div>
+<div class="tile"><div class="num" id="dFollow">9</div><div class="lab">Follow ups due today</div></div>
+<div class="tile"><div class="num" id="dVisits">13</div><div class="lab" id="dVisitsLab">Visits booked today</div></div>
+</div>
+</div>
+</div>
+</div>
+</div></div></section>
+<section id="what"><div class="wrap"><p class="eyebrow">What you get</p><h2>One simple system. Sarvesh sets it up for you.</h2><p class="lead" style="margin-top:14px">Revenue Leak Fix by LeadSetu. Replies, booking, follow ups and a weekly report, installed in 7 to 14 days.</p>
+<p class="lead" style="margin-top:18px">No limit on business type or city. If customers enquire before they buy, this system fits.</p>
+<div class="langs" aria-label="Business types LeadSetu works for">
+<span>Real estate</span><span>Coaching and education</span><span>Clinics and healthcare</span><span>Salons and spas</span><span>Restaurants and cafes</span><span>Shops and showrooms</span><span>Home services</span><span>Consultants and agencies</span><span>Any other business</span>
+</div><h3 class="subhead">One person. Clear numbers. Proved first.</h3>
+<div class="account">
+<div class="account-card"><div class="num">01</div><h3>You deal with me directly</h3><p>I am Sarvesh. I work with businesses in any city, and the setup is done online. I train your staff and take your call when something needs attention. No ticket queue, no handover to a stranger.</p></div>
+<div class="account-card"><div class="num">02</div><h3>Numbers you can check</h3><p>Every week you get one short report. Leads received, reply time, follow ups completed, visits booked, sales closed, and the leads most likely to buy next.</p></div>
+<div class="account-card"><div class="num">03</div><h3>A paid 14 day pilot</h3><p>We measure reply time and follow ups before and after. If the numbers do not improve in your business, you do not continue. Simple.</p></div>
+</div><h3 class="subhead">How it works, step by step</h3>
+
+
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Enquiry arrives</h3><p>A customer writes to your WhatsApp from Instagram, Google, your website or a portal. Any hour, any day.</p></div>
+<div class="step"><div class="n">2</div><h3>Reply in under a minute</h3><p>A polite reply in the customer language asks three or four simple questions. What they want, budget, area, timing.</p></div>
+<div class="step"><div class="n">3</div><h3>Appointment booked</h3><p>The customer picks a time slot for a visit, demo, call or appointment. Your team gets an alert with a clear summary. A reminder goes before it.</p></div>
+<div class="step"><div class="n">4</div><h3>Follow ups on schedule</h3><p>No reply, or did not show up? A polite follow up goes on set days. Anyone who asks to stop is never written to again.</p></div>
+<div class="step"><div class="n">5</div><h3>Weekly owner report</h3><p>One short report each week. Leads, reply time, visits, sales, and the five leads most likely to buy next.</p></div>
+</div>
+<div class="langs">
+<span>English <small>Hello. Thank you for your enquiry.</small></span>
+<span>తెలుగు <small>నమస్కారం. మీ enquiry కి ధన్యవాదాలు.</small></span>
+<span>हिन्दी <small>नमस्ते. आपकी enquiry के लिए धन्यवाद.</small></span>
+<span>मराठी <small>नमस्कार. तुमच्या enquiry बद्दल धन्यवाद.</small></span>
+</div><h3 class="subhead">Where your money leaks today</h3>
+
+
+<p class="lead" style="margin-top:12px">You already pay for ads, portals and staff to bring in enquiries. The leak sits after the enquiry arrives. It stays hidden until someone measures it.</p>
+<div class="ba">
+<div class="ba-col before"><h3>Today, without the system</h3><ul>
+<li><span class="mark">✕</span><span><b>Late replies.</b> Night and Sunday enquiries wait for hours. The customer buys from whoever replied first.</span></li>
+<li><span class="mark">✕</span><span><b>Forgotten follow ups.</b> Call tomorrow lives in someone's head. Tomorrow often never comes.</span></li>
+<li><span class="mark">✕</span><span><b>No clear owner view.</b> You ask how many leads came and get three different answers.</span></li>
+<li><span class="mark">✕</span><span><b>Staff time spent on typing.</b> Your best people spend hours on the same first replies and sheet entries.</span></li>
+<li><span class="mark">✕</span><span><b>Unknown ad quality.</b> You cannot tell which source brings buyers and which brings only enquiries.</span></li>
+</ul></div>
+<div class="ba-col after"><h3>With LeadSetu Revenue Leak Fix</h3><ul>
+<li><span class="mark">✓</span><span><b>Reply in under a minute,</b> at any hour, in Telugu, Hindi, Marathi or English.</span></li>
+<li><span class="mark">✓</span><span><b>Every follow up sent</b> on schedule, politely, with a clear opt out. Nothing depends on memory.</span></li>
+<li><span class="mark">✓</span><span><b>One owner view</b> shows leads, reply time, visits and sales, updated as things happen.</span></li>
+<li><span class="mark">✓</span><span><b>Staff speak to qualified leads</b> who have already shared budget, area and timing.</span></li>
+<li><span class="mark">✓</span><span><b>Source wise reporting</b> shows which ads bring buyers, so you can stop paying for the rest.</span></li>
+</ul></div>
+</div><h3 class="subhead">Everything included</h3>
+
+
+<p class="lead" style="margin-top:12px">Each part exists for one reason: more of your enquiries should become visits, and more visits should become sales. Nothing is added for show.</p>
+<div class="svc">
+<div class="svc-card"><h3>Instant WhatsApp reply and qualification</h3><p>Every enquiry answered in under a minute, in Telugu, Hindi, Marathi or English. The customer answers your key questions and books a visit, demo, call or appointment.</p><p class="for">For any business that receives enquiries</p></div>
+<div class="svc-card"><h3>Scheduled follow up sequence</h3><p>Polite follow ups for people who did not reply or did not show up. Sent on set days, stopped the moment they respond or opt out. Only people who enquired first. No spam, ever.</p><p class="for">For businesses losing leads after day one</p></div>
+<div class="svc-card"><h3>Simple lead tracking board</h3><p>New, Contacted, Visit Booked, Negotiation, Won or Lost. Your team updates one board instead of five sheets, and no lead quietly disappears.</p><p class="for">For owners who cannot see their own pipeline</p></div>
+<div class="svc-card"><h3>Owner view and weekly report</h3><p>Leads today, reply time, follow ups due, visits booked, sales, and which source brings buyers. Each week, a short report names the five leads most likely to buy.</p><p class="for">For owners who decide by numbers</p></div>
+<div class="svc-card"><h3>Agency white label delivery</h3><p>Marketing agencies can offer this under their own name. You keep the client relationship. I build and maintain the setup behind the scenes and report to you.</p><p class="for">For marketing agencies and consultants</p></div>
+<div class="svc-card"><h3>Setup, training and support</h3><p>Live in 7 to 14 days. I train your staff in one session, adjust the questions and follow ups with you, and remain responsible for the system working each month.</p><p class="for">Included in every plan below</p></div>
+</div><h3 class="subhead">Tools are easy to copy. Results are not.</h3>
+
+
+<p class="lead" style="margin-top:12px">Software is now easy to find and easy to copy. A sample chat can be built in an afternoon. A working result in a real business is a different job. That difference is what you pay for here.</p>
+<div class="why-grid">
+<div class="why-card"><h3>What a copied tool does not do</h3>
+<p>A tool on its own does not know your business. It does not clean up duplicate numbers, wrong numbers and old sheets. It does not know which questions your customers actually answer, or when a follow up starts to irritate them. It does not train your staff, and it does not answer for itself on a busy Sunday night.</p>
+<p>Most setups fail quietly for these ordinary reasons. The tool was fine. Nobody owned the result.</p></div>
+<div class="why-card"><h3>What you pay for here</h3><ul>
+<li><span><b>Correct setup on your real lead sources.</b> Website, Instagram, Google, portals, walk ins and existing sheets, joined into one flow.</span></li>
+<li><span><b>Questions in your customer language.</b> Telugu, Hindi, Marathi and English, worded the way your customers speak.</span></li>
+<li><span><b>Staff training.</b> Your team learns the board in one session and knows exactly what to do with each lead.</span></li>
+<li><span><b>Follow up discipline.</b> Set days, polite wording, opt out respected, and a record of every message sent.</span></li>
+<li><span><b>Weekly measurement.</b> Reply time, follow ups, visits and sales reported to you in plain numbers.</span></li>
+<li><span><b>One accountable person.</b> Me. If it breaks or underperforms, you call one number and I fix it.</span></li>
+</ul></div>
+</div><h3 class="subhead">Check your time saved</h3>
+
+
+<p class="lead" style="margin-top:12px">Move the sliders to match your business. The method is shown in full. The result is an estimate for planning, not a promise.</p>
+<div class="calc">
+<div class="calc-inputs">
+<div class="field"><label>Enquiries per month <output id="oEnq">300</output></label>
+<input type="range" id="inEnq" min="30" max="2000" step="10" value="300">
+<div class="note">WhatsApp, Instagram, website and calls, all together.</div></div>
+<div class="field"><label>Staff minutes per enquiry today <output id="oMin">12 min</output></label>
+<input type="range" id="inMin" min="2" max="30" step="1" value="12">
+<div class="note">First replies, follow ups and typing into a sheet or record.</div></div>
+<div class="field"><label>Staff cost per hour <output id="oCost">₹300</output></label>
+<input type="range" id="inCost" min="100" max="1000" step="25" value="300">
+<div class="note">Monthly salary divided by working hours. ₹35,000 a month is about ₹200 an hour.</div></div>
+<div class="field"><label>Average sale value <output id="oSale">₹50,000</output></label>
+<input type="range" id="inSale" min="2000" max="500000" step="1000" value="50000">
+<div class="note">One booking, admission, treatment, order or service package.</div></div>
+<div class="field"><label>Current conversion <output id="oConv">5%</output></label>
+<input type="range" id="inConv" min="1" max="30" step="0.5" value="5">
+<div class="note">Out of 100 enquiries, how many become sales today?</div></div>
+<div class="field"><label>If faster replies improve conversion by <output id="oImp">+2 points</output></label>
+<input type="range" id="inImp" min="0" max="10" step="0.5" value="2">
+<div class="note">This is your assumption, not my promise. Set it to zero to see time savings only.</div></div>
+</div>
+<div class="calc-out">
+<p class="verdict" id="verdict"></p>
+<div class="out-grid">
+<div class="out-tile"><div class="num" id="outHours">0 hrs</div><div class="lab">Staff hours saved every month</div></div>
+<div class="out-tile"><div class="num" id="outCost">₹0</div><div class="lab">Staff cost saved every month</div></div>
+<div class="out-tile"><div class="num" id="outSales">0</div><div class="lab">Extra sales a month at your assumed improvement</div></div>
+<div class="out-tile"><div class="num" id="outRev">₹0</div><div class="lab">Extra revenue a month, illustrative only</div></div>
+</div>
+<div class="formula" id="formula"></div>
+</div>
+</div></div></section><section id="offer"><div class="wrap">
+<div class="print-bar">
+<p><b>Offer sheet only view.</b> Download the offer sheet file, or use your browser menu to save or print this view as a PDF.</p>
+<button class="btn btn-amber" id="downloadOfferBtn" type="button">Download offer sheet</button>
+<button class="btn btn-ghost" id="exitPrint" type="button">Back to full page</button>
+</div>
+<div class="offer-head">
+<p class="eyebrow">LeadSetu by Sarvesh</p>
+<h2>Every enquiry answered in under a minute. Every lead tracked to sale.</h2>
+<p class="lead" style="margin-top:10px">Revenue Leak Fix, installed in 7 to 14 days, with staff training and a weekly owner report. One named person is responsible for setup and support.</p>
+</div>
+<p class="eyebrow">Price</p>
+<h2>Start with a 14 day paid pilot. Continue only if it works.</h2>
+<p class="lead" style="margin-top:12px">No free implementation and no pressure to sign a long contract. The pilot proves that reply time and follow ups improve in your business before you commit further.</p>
+<div class="price-grid">
+<div class="price featured"><span class="badge">Start here. First 5 clients</span>
+<div class="pname">14 Day Pilot</div><div class="pfor">Founding price. Credited against setup.</div>
+<div class="amt">₹25,000 <small>one time</small></div>
+<div class="plus">Fully credited if you continue</div>
+<ul>
+<li>Instant WhatsApp reply and qualification, live on your number</li>
+<li>Scheduled follow up sequence with opt out</li>
+<li>Lead tracking board and owner view</li>
+<li>Before and after report on reply time and follow ups</li>
+<li>In exchange, a testimonial and case study permission if it works</li>
+</ul></div>
+<div class="price">
+<div class="pname">Growth System</div><div class="pfor">Single branch or one sales team</div>
+<div class="amt">₹1,25,000 <small>setup</small></div>
+<div class="plus">Plus ₹35,000 per month</div>
+<ul>
+<li>Everything in the pilot, set up fully for your business</li>
+<li>Four languages: Telugu, Hindi, Marathi and English</li>
+<li>Appointment, visit, demo or call booking with reminders</li>
+<li>Weekly owner report with the five hottest leads</li>
+<li>Staff training, monthly tuning and support</li>
+</ul></div>
+<div class="price">
+<div class="pname">Premium</div><div class="pfor">Multiple branches, larger teams, custom needs</div>
+<div class="amt">₹2,50,000 <small>setup</small></div>
+<div class="plus">Plus ₹75,000 per month</div>
+<ul>
+<li>Everything in Growth, across branches and teams</li>
+<li>Custom connections with your existing tools</li>
+<li>Branch wise and agent wise performance reports</li>
+<li>Priority support and faster changes</li>
+</ul></div>
+</div>
+<div class="agency-band">
+<div><b>Agency white label</b><p>You offer it under your name. I deliver behind the scenes.</p></div>
+<div class="amt">₹60,000 setup plus ₹20,000 per month <span style="font-size:15px;color:#d9d5ff">per client, or 30 percent revenue share, whichever is higher</span></div>
+<div><b>Outside India</b><p>USD 2,500 setup plus USD 750 per month.</p></div>
+</div>
+<div class="terms"><h3>Simple, honest terms</h3><ul>
+<li><b>50 percent advance</b> before work begins, <b>50 percent on go live</b>. The monthly fee is paid monthly in advance.</li>
+<li><b>Pilot fee credited</b> against setup if you continue after the 14 days.</li>
+<li><b>Installed in 7 to 14 days</b> from advance payment, subject to you sharing services, prices and lead sources on time.</li>
+<li><b>No free implementation.</b> The free part is the 20 minute Lead Leak Audit. The build is paid.</li>
+<li><b>Consent respected.</b> Messages go only to people who enquired first, with a clear opt out. Fully legal messaging only.</li>
+<li><b>Continue only if it works.</b> If reply time and follow ups do not measurably improve in the pilot, do not continue.</li>
+</ul></div>
+<div class="hero-ctas no-print">
+<button class="btn btn-amber talk-open" type="button">Talk to Sarvesh</button>
+<button class="btn btn-ghost" id="printBtn" type="button">Offer sheet view</button>
+<button class="btn btn-ghost" id="downloadOfferBtn2" type="button">Download offer sheet</button>
+<button class="btn btn-ghost" id="downloadPageBtn" type="button">Download this page</button>
+</div>
+<p class="no-print" style="color:#c9c4f5;font-size:15px;margin-top:12px">This page works offline as a single file once downloaded. The offer sheet downloads on its own, ready to save, print or send.</p>
+</div></section><section id="about"><div class="wrap">
+<p class="eyebrow">About Sarvesh</p>
+<h2>Meet Sarvesh</h2>
+<div class="about">
+<div class="face" aria-hidden="true">S</div>
+<div>
+<h3>Sarvesh. Data Analyst and AI Automation professional.</h3>
+<p>I am Sarvesh. I work with clients <b>across India</b> and <b>remotely, anywhere</b>. Your city and your business type are not a limit. I have about <b>1.5 years of combined experience</b> across data analysis, data operations and AI work, including LLM evaluation work as an AI analyst. My strength is joining the two sides together: clean data and reporting on one side, practical AI assisted workflows on the other.</p>
+<p>I speak <b>Telugu, Hindi, Marathi and English</b>, so your customers are answered the way your own team would speak to them. I built LeadSetu for a plain reason. Lead based businesses rarely have a lead problem. They have a <b>reply and follow up problem</b>. One system, installed properly, measured honestly, with one person answerable for it.</p>
+<div class="skill-chips">
+<span>SQL</span><span>Python</span><span>Power BI</span><span>Excel</span>
+<span>Data quality and reconciliation</span><span>LLM evaluation</span>
+<span>n8n and workflow automation</span><span>AI assisted lead response systems</span>
+<span>Dashboards and owner reporting</span>
+</div>
+</div>
+</div>
+</div></section><section id="faq"><div class="wrap">
+<p class="eyebrow">Common questions</p>
+<h2>Questions owners ask</h2>
+<details><summary>Can we not build this ourselves with new software?</summary><div class="ans">You can try, and some businesses do. The software itself is the easy part. The work that decides the result is connecting your real lead sources, cleaning old data, wording questions in your customer language, training staff, setting follow up timing, and checking the numbers every week. If you would rather spend your time selling, that work is what I take off your plate, and I stay answerable for it.</div></details>
+<details><summary>Is this spam?</summary><div class="ans">No. Messages go only to people who enquired with your business first. Every follow up includes a clear opt out, and anyone who opts out is never written to again. No purchased lists and no bulk blasting. Fully legal messaging only.</div></details>
+<details><summary>Will it replace my staff?</summary><div class="ans">No. It handles the first reply, basic questions, booking, follow ups and record keeping. Your staff do what people do best: speak with qualified, interested customers and close the sale. They simply stop spending hours on typing.</div></details>
+<details><summary>How long does installation take?</summary><div class="ans">7 to 14 days from advance payment to go live, depending on how quickly you share your services, prices and lead sources. The 14 day pilot runs on the same system.</div></details>
+<details><summary>What do you need from us?</summary><div class="ans">Four things: your WhatsApp business number, your services or projects with prices, where your leads come from, and one staff member as the point of contact. I handle the rest.</div></details>
+<details><summary>What if it does not work for us?</summary><div class="ans">That is exactly why the pilot exists. In 14 days we measure reply time and follow ups before and after. If they do not measurably improve, you do not continue, and you keep the report showing your numbers either way.</div></details>
+<details><summary>Which languages can it reply in?</summary><div class="ans">Telugu, Hindi, Marathi and English. The customer is answered in the language they write in, and your team sees a clear summary of every conversation.</div></details>
+<details><summary>How do I book a call with Sarvesh?</summary><div class="ans">Tap any Talk to Sarvesh button on this page. The booking assistant asks a few basic details and your preferred time, then schedules your appointment and saves your details automatically. Sarvesh will message you on WhatsApp to confirm. You can also write directly to +91 8096047347 on WhatsApp, or email sarvesh.workkk@gmail.com.</div></details>
+</div></section><div class="wrap"><div class="cta-final" id="audit">
+<p class="eyebrow">Book a call</p><h2>Book a free 20 minute Lead Leak Audit</h2>
+<p>I will look at how your enquiries are answered today, estimate what late replies and missed follow ups are costing you, and walk through this demo using your own business numbers. No pressure. If there is no leak, I will tell you plainly.</p>
+<div class="hero-ctas" style="justify-content:center">
+<button class="btn btn-amber talk-open" type="button">Book my free audit</button>
+</div>
+<div class="contact-slots">
+<a class="slot" href="https://wa.me/918096047347" target="_blank" rel="noopener"><small>WhatsApp</small>+91 8096047347<br><span style="font-size:14px;color:#d9d5ff">ID @SarvesH7753</span></a>
+<a class="slot" href="tel:+918096047347"><small>Call</small>+91 8096047347</a>
+<a class="slot" href="mailto:sarvesh.workkk@gmail.com"><small>Email</small>sarvesh.workkk@gmail.com</a>
+</div>
+<p style="font-size:14.5px;margin-top:18px">Any business type. Any city. Clients across India and remote clients worldwide. Agency partners welcome.</p>
+</div></div>
+
+<footer><div class="wrap">
+<span><b style="color:#fff">LeadSetu by Sarvesh.</b> Revenue Leak Fix for any business that gets enquiries, in any city.</span>
+<span>WhatsApp: <a href="https://wa.me/918096047347" target="_blank" rel="noopener">+91 8096047347</a> (ID @SarvesH7753) · Call: <a href="tel:+918096047347">+91 8096047347</a> · Email: <a href="mailto:sarvesh.workkk@gmail.com">sarvesh.workkk@gmail.com</a></span>
+<span>Demo businesses, chats and owner numbers on this page are samples. Calculator results are estimates, not guarantees.</span>
+</div></footer>
+
+<button class="float-talk talk-open" type="button">Talk to Sarvesh</button>
+
+<div class="bot-overlay" id="botOverlay" role="dialog" aria-modal="true" aria-label="Book a call with Sarvesh">
+<div class="bot-panel">
+<div class="bot-head">
+<div class="avatar">S</div>
+<div><div class="bname">Book a call with Sarvesh</div><div class="bstat">Free 20 minute Lead Leak Audit. Takes about a minute.</div></div>
+<button class="bot-close" id="botClose" type="button">Close</button>
+</div>
+<div class="bot-progress"><i id="botBar"></i></div>
+<div class="bot-chat" id="botChat" aria-live="polite"></div>
+<div class="bot-input" id="botInput"></div>
+</div>
+</div>
+
+<script>
+"use strict";
+const LEAD_ENDPOINT_URL = "https://script.google.com/macros/s/AKfycbyz_4DK_6hFTxJjzm3MTnyqsX4IkXvnavhsidROVynzX_R0Ag3u6TGOs36zzsLpMhac8g/exec";
+var SCEN = {
+realestate:[
+{chip:"2BHK at night",biz:"GreenNest Realty",avatar:"G",clock:"11:24 PM",day:"Sunday",stage2:"Visit Booked",visitsLab:"Visits booked today",customer:"Ramesh K.",source:"Instagram",enquiry:"Hi, saw your 2BHK post. What is the price?",greeting:"Hello Ramesh garu. Thank you for enquiring about our 2BHK homes. I will help you in one minute, even at this hour.",questions:[{q:"Which area are you looking in?",options:["Whitefield","Sarjapur Road","Electronic City"]},{q:"What is your budget range?",options:["₹60 to 80 lakh","₹80L to ₹1 Cr","Above ₹1 Cr"]}],slotQ:"Would you like to see the model flat? Please pick a time.",slots:["Tomorrow 11 AM","Tomorrow 4 PM","Saturday 12 PM"],confirmMsg:function(s){return "Site visit booked for "+s+".\nLocation and directions will be sent here.\nOur advisor will call 30 minutes before. Reply STOP anytime to opt out.";},summary:"2BHK, Whitefield, ₹80L to ₹1 Cr",result:"<b>Result:</b> replied in 38 seconds at 11:24 PM, visit booked, reminder and follow ups scheduled, owner sees the lead on the board at once.",nego:"<b>After the visit:</b> your advisor marks Negotiation with one tap. The price sheet is sent, with follow ups on day 2 and day 5.",won:"<b>Booking done.</b> The lead moves to Won and Instagram gets the credit. You can see exactly which ad brought this sale."},
+{chip:"Reschedule a visit",biz:"GreenNest Realty",avatar:"G",clock:"8:12 AM",day:"Saturday",stage2:"Visit Booked",visitsLab:"Visits booked today",customer:"Divya M.",source:"WhatsApp",enquiry:"Sorry, I cannot come for the 11 AM visit today. Something came up.",greeting:"No problem at all, Divya garu. Thank you for telling us early. Let me fix a new time for you.",questions:[{q:"Which day suits you better?",options:["Tomorrow","Next Saturday","A weekday evening"]}],slotQ:"Please pick a new time. Your advisor will be informed at once.",slots:["Tomorrow 11 AM","Tomorrow 5 PM","Saturday 12 PM"],confirmMsg:function(s){return "Visit rescheduled to "+s+".\nA reminder will come 2 hours before.\nYour advisor has been updated. Reply STOP anytime to opt out.";},summary:"3BHK visit rescheduled",result:"<b>Result:</b> replied in 24 seconds, new time confirmed, old slot released, owner and advisor updated without a single call.",nego:"<b>After the visit:</b> the advisor marks Negotiation. Price sheet and follow ups go on schedule.",won:"<b>Booking done.</b> A saved visit became a sale, and the board shows the full history."},
+{chip:"NRI video call",biz:"GreenNest Realty",avatar:"G",clock:"2:40 AM",day:"Wednesday",stage2:"Video Call Booked",visitsLab:"Calls booked today",customer:"Arun P., Dubai",source:"Google",enquiry:"I live in Dubai. Can I see the project on a video call? It is evening here.",greeting:"Hello Arun garu. Yes, we do full video walkthroughs for NRI buyers. I will book one at a time that suits Dubai hours.",questions:[{q:"What are you looking for?",options:["2BHK for family","3BHK as investment","Plot or villa"]},{q:"Your budget range?",options:["₹80L to ₹1.2 Cr","₹1.2 to 1.8 Cr","Above ₹1.8 Cr"]}],slotQ:"Please pick a slot. Times shown in IST, with Dubai time beside them.",slots:["Today 8 PM IST (6:30 PM Dubai)","Tomorrow 8 PM IST (6:30 PM Dubai)","Saturday 4 PM IST (2:30 PM Dubai)"],confirmMsg:function(s){return "Video call booked: "+s+".\nThe meeting link and price sheet will be sent here.\nReply STOP anytime to opt out.";},summary:"NRI buyer, 3BHK investment, Dubai",result:"<b>Result:</b> replied in 41 seconds at 2:40 AM IST, video call booked across time zones, owner sees an NRI lead worth following first.",nego:"<b>After the call:</b> documents and payment plan go on WhatsApp, with follow ups timed for Dubai evenings.",won:"<b>Booking done from abroad.</b> The lead moves to Won, credited to Google."}
+],
+coaching:[
+{chip:"JEE fee enquiry",biz:"BrightPath Academy",avatar:"B",clock:"9:58 PM",day:"Tuesday",stage2:"Demo Booked",visitsLab:"Demo classes booked today",customer:"Suresh V.",source:"Google",enquiry:"Hi, what are the fees for JEE coaching? My son is in Class 11.",greeting:"Namaste Suresh garu. Thank you for enquiring about JEE coaching. Fees depend on the batch, so let me ask two quick questions and book a free demo class.",questions:[{q:"Which batch timing suits your son?",options:["Morning","Evening","Weekend"]},{q:"What matters most to you?",options:["Small batch size","Test series","Fees and instalments"]}],slotQ:"He can attend one free demo class first. Which day works?",slots:["Tomorrow 5 PM","Thursday 5 PM","Saturday 10 AM"],confirmMsg:function(s){return "Free demo class booked for "+s+".\nCampus location is sent below. Fee details will be shared by our counsellor after the demo.\nReply STOP anytime to opt out.";},summary:"JEE, Class 11, Evening batch",result:"<b>Result:</b> replied in 35 seconds at night, demo class booked, fee follow up scheduled, owner sees the enquiry the same evening.",nego:"<b>After the demo:</b> the counsellor marks Negotiation. Fee structure and instalment options go on WhatsApp.",won:"<b>Admission done.</b> The lead moves to Won, credited to Google."},
+{chip:"NEET batch timing",biz:"BrightPath Academy",avatar:"B",clock:"7:45 AM",day:"Monday",stage2:"Call Booked",visitsLab:"Calls booked today",customer:"Priya S.",source:"Instagram",enquiry:"Hello, my daughter wants NEET coaching. What are the batch timings?",greeting:"Namaste Priya garu. We have morning and evening NEET batches. Let me note her details and book a short counsellor call for you.",questions:[{q:"Which class is she in now?",options:["Class 11","Class 12","Dropper or Repeater"]},{q:"Which timing do you prefer?",options:["Morning 7 AM","Evening 5 PM","Either is fine"]}],slotQ:"Our counsellor can call you at these times. Which suits you?",slots:["Today 12 PM","Today 4 PM","Today 7 PM"],confirmMsg:function(s){return "Counsellor call booked for "+s+".\nBatch timings and fees will be explained on the call.\nReply STOP anytime to opt out.";},summary:"NEET, Class 12, Evening batch",result:"<b>Result:</b> replied in 29 seconds before office hours, counsellor call booked, owner knows exactly how many NEET enquiries came today.",nego:"<b>After the call:</b> a campus visit is offered, with follow ups on day 2 and day 5.",won:"<b>Admission done.</b> The lead moves to Won, credited to Instagram."},
+{chip:"Scholarship test",biz:"BrightPath Academy",avatar:"B",clock:"6:20 PM",day:"Friday",stage2:"Registered",visitsLab:"Registrations today",customer:"Kavya R.",source:"Website",enquiry:"I saw your scholarship test post. How do I register?",greeting:"Hello Kavya. Registration takes one minute here itself. The test can earn you up to 100 percent scholarship, based on your score.",questions:[{q:"Which course are you preparing for?",options:["JEE","NEET","Foundation, Class 9 or 10"]},{q:"Your current school board?",options:["CBSE","State board","ICSE"]}],slotQ:"Please pick your test slot.",slots:["Sunday 10 AM","Sunday 2 PM","Next Sunday 10 AM"],confirmMsg:function(s){return "Registered for the scholarship test: "+s+".\nYour hall ticket number is sent below. Please carry a school ID card.\nReply STOP anytime to opt out.";},summary:"Scholarship test, NEET, CBSE",result:"<b>Result:</b> replied in 33 seconds, registration completed in chat, reminder scheduled, owner sees registrations filling in real time.",nego:"<b>After the test:</b> the result and scholarship offer go on WhatsApp the same day.",won:"<b>Admission done with scholarship.</b> The lead moves to Won, credited to your website."}
+],
+clinic:[
+{chip:"Implant cost enquiry",biz:"SmileCare Dental",avatar:"S",clock:"10:15 PM",day:"Thursday",stage2:"Appointment",visitsLab:"Appointments booked today",customer:"Anitha R.",source:"Website",enquiry:"Hello, what is the cost of a dental implant?",greeting:"Hello Anitha garu. Implant cost depends on the tooth and bone condition, so the doctor first checks and then gives an exact estimate. Let me book that consultation.",questions:[{q:"Which tooth is missing?",options:["One back tooth","One front tooth","More than one tooth"]},{q:"Any pain right now?",options:["No pain","Mild pain","Severe pain"]}],slotQ:"The doctor can see you at these times. Which one shall I book?",slots:["Tomorrow 10 AM","Tomorrow 12:30 PM","Tomorrow 6 PM"],confirmMsg:function(s){return "Consultation booked for "+s+".\nLocation is sent below. The exact estimate will be given after the checkup.\nReply STOP anytime to opt out.";},summary:"Dental implant, one back tooth",result:"<b>Result:</b> replied in 36 seconds at night, consultation booked instead of a price guess, owner sees a high value enquiry first thing.",nego:"<b>After consultation:</b> the treatment plan and cost estimate go on WhatsApp, with a follow up on day 2.",won:"<b>Treatment started.</b> The lead moves to Won, credited to your website."},
+{chip:"Skin treatment",biz:"GlowSkin Clinic",avatar:"G",clock:"1:30 PM",day:"Saturday",stage2:"Appointment",visitsLab:"Appointments booked today",customer:"Meena T.",source:"Instagram",enquiry:"Hi, I have acne marks. Do you have treatment for this?",greeting:"Hello Meena garu. Yes, our doctor treats acne and marks after checking your skin type. Let me book your appointment.",questions:[{q:"How long have you had this concern?",options:["Under 6 months","6 months to 2 years","More than 2 years"]},{q:"Have you taken treatment before?",options:["Yes, elsewhere","No, first time"]}],slotQ:"Please pick an appointment time.",slots:["Today 5 PM","Tomorrow 11 AM","Tomorrow 4 PM"],confirmMsg:function(s){return "Appointment booked for "+s+".\nLocation is sent below. Please avoid makeup before the visit if possible.\nReply STOP anytime to opt out.";},summary:"Acne marks, first treatment",result:"<b>Result:</b> replied in 31 seconds on a busy Saturday, appointment booked, owner sees Instagram bringing real patients.",nego:"<b>After consultation:</b> the treatment plan goes on WhatsApp, with session reminders.",won:"<b>Treatment package started.</b> The lead moves to Won, credited to Instagram."},
+{chip:"Reminder reply",biz:"SmileCare Dental",avatar:"S",clock:"9:00 AM",day:"Monday",stage2:"Appointment",visitsLab:"Appointments booked today",customer:"Vikram N.",source:"WhatsApp",enquiry:"Reminder reply: I need to shift my 11 AM appointment today.",greeting:"Thank you for replying to the reminder, Vikram garu. No problem, let me move your appointment.",questions:[{q:"What would you prefer?",options:["Later today","Tomorrow","This weekend"]}],slotQ:"Please pick the new time.",slots:["Today 4 PM","Today 6:30 PM","Tomorrow 11 AM"],confirmMsg:function(s){return "Appointment moved to "+s+".\nThe 11 AM slot is released for another patient.\nReply STOP anytime to opt out.";},summary:"Appointment rescheduled by reminder",result:"<b>Result:</b> reminder reply handled in 22 seconds, slot reused for another patient, front desk made zero calls.",nego:"<b>After the visit:</b> the treatment plan and next sitting are shared on WhatsApp.",won:"<b>Treatment completed.</b> The lead moves to Won with the full history visible."}
+]
+};
+var BASE={leads:41,follow:9,visits:13};
+var niche="realestate", exIndex=0, timers=[], auto=false;
+var chat=document.getElementById("chat"),optionsEl=document.getElementById("options");
+function cur(){return SCEN[niche][exIndex];}
+function later(fn,ms){timers.push(setTimeout(fn,ms));}
+function clearTimers(){timers.forEach(clearTimeout);timers=[];}
+function scrollChat(){chat.scrollTop=chat.scrollHeight;}
+function addNote(text){var d=document.createElement("div");d.className="sys-note";d.textContent=text;chat.appendChild(d);scrollChat();}
+function addBubble(text,who,time){var d=document.createElement("div");d.className="bubble "+who;d.appendChild(document.createTextNode(text));var t=document.createElement("span");t.className="t";t.textContent=time+(who==="bot"?" ✓✓":"");d.appendChild(t);chat.appendChild(d);scrollChat();}
+function showTyping(cb){var d=document.createElement("div");d.className="typing";d.innerHTML="<i></i><i></i><i></i>";chat.appendChild(d);scrollChat();later(function(){d.remove();cb();},auto?600:800);}
+function setStage(stage){
+var cols=document.querySelectorAll(".crm-col");
+cols.forEach(function(c){c.classList.remove("active");});
+var card=document.getElementById("leadCard");
+if(stage<0){if(card)card.remove();return;}
+var col=cols[stage];col.classList.add("active");
+if(!card){card=document.createElement("div");card.className="lead-card";card.id="leadCard";}
+var s=cur();
+card.innerHTML="<b></b> <span></span> <span class='src'></span>";
+card.querySelector("b").textContent=s.customer;
+card.querySelectorAll("span")[0].textContent="· "+s.summary;
+card.querySelector(".src").textContent="· via "+s.source;
+col.querySelector(".slot-body").appendChild(card);
+}
+function flashNum(id,val){var el=document.getElementById(id);el.textContent=val;el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash");}
+function renderExamples(){
+var row=document.getElementById("exampleRow");row.innerHTML="";
+SCEN[niche].forEach(function(s,i){
+var b=document.createElement("button");b.type="button";b.className="ex-chip";b.textContent=(i+1)+". "+s.chip;
+b.setAttribute("aria-pressed",i===exIndex?"true":"false");
+b.onclick=function(){exIndex=i;renderExamples();resetDemo();};
+row.appendChild(b);
+});
+}
+function resetDemo(){
+clearTimers();auto=false;
+var s=cur();
+document.getElementById("bizName").textContent=s.biz;
+document.getElementById("bizAvatar").textContent=s.avatar;
+document.getElementById("bizClock").innerHTML=s.clock+"<br><span style='font-weight:600'>"+s.day+"</span>";
+document.getElementById("stage2Name").textContent=s.stage2;
+document.getElementById("dVisitsLab").textContent=s.visitsLab;
+chat.innerHTML="";
+addNote(s.day+" at "+s.clock+". A customer writes:");
+addNote("Sample chat. Press Play demo, or Tap answers.");
+optionsEl.innerHTML="<span class='hint'>The customer is about to write.</span>";
+setStage(-1);
+document.getElementById("resultNote").classList.remove("show");
+document.getElementById("dLeads").textContent=BASE.leads;
+document.getElementById("dResp").textContent="Waiting";
+document.getElementById("dFollow").textContent=BASE.follow;
+document.getElementById("dVisits").textContent=BASE.visits;
+document.getElementById("barBad").style.width="0";
+document.getElementById("barGood").style.width="0";
+}
+function showOptions(list,onPick){
+optionsEl.innerHTML="";
+list.forEach(function(label){
+var b=document.createElement("button");b.className="opt";b.type="button";b.textContent=label;
+b.onclick=function(){onPick(label);};
+optionsEl.appendChild(b);
+});
+if(auto){later(function(){var btns=optionsEl.querySelectorAll(".opt");if(btns.length)btns[Math.min(1,btns.length-1)].click();},1000);}
+}
+function startDemo(autoplay){
+resetDemo();auto=autoplay;
+var s=cur();
+later(function(){
+chat.innerHTML="";
+addNote(s.day+" at "+s.clock+", via "+s.source);
+addBubble(s.enquiry,"cust",s.clock);
+setStage(0);
+flashNum("dLeads",BASE.leads+1);
+document.getElementById("barBad").style.width="100%";
+optionsEl.innerHTML="<span class='hint'>Without LeadSetu, this waits for staff.</span>";
+later(function(){
+showTyping(function(){
+addBubble(s.greeting,"bot",s.clock);
+flashNum("dResp","38 sec");
+document.getElementById("barGood").style.width="4%";
+setStage(1);
+askQuestion(0);
+});
+},auto?800:1200);
+},320);
+}
+function askQuestion(i){
+var s=cur();
+if(i>=s.questions.length){askSlot();return;}
+var q=s.questions[i];
+showTyping(function(){
+addBubble(q.q,"bot",s.clock);
+optionsEl.innerHTML="<span class='hint' style='width:100%'>Tap the customer answer:</span>";
+showOptions(q.options,function(label){
+optionsEl.innerHTML="<span class='hint'>One moment.</span>";
+addBubble(label,"cust",s.clock);
+later(function(){askQuestion(i+1);},280);
+});
+});
+}
+function askSlot(){
+var s=cur();
+showTyping(function(){
+addBubble(s.slotQ,"bot",s.clock);
+optionsEl.innerHTML="<span class='hint' style='width:100%'>Tap a time slot:</span>";
+showOptions(s.slots,function(label){
+optionsEl.innerHTML="<span class='hint'>One moment.</span>";
+addBubble(label,"cust",s.clock);
+later(function(){
+showTyping(function(){
+addBubble(s.confirmMsg(label),"bot",s.clock);
+setStage(2);
+flashNum("dVisits",BASE.visits+1);
+flashNum("dFollow",BASE.follow+2);
+optionsEl.innerHTML="<span class='hint'>Booked at "+s.clock+", with no staff involved.</span>";
+showResult(0);
+});
+},280);
+});
+});
+}
+function showResult(stage){
+var s=cur(),box=document.getElementById("resultNote"),txt=document.getElementById("resultText"),btn=document.getElementById("resultBtn");
+box.classList.add("show");
+if(stage===0){txt.innerHTML=s.result;btn.textContent="Fast forward: after the visit";
+btn.onclick=function(){setStage(3);showResult(1);};}
+else if(stage===1){txt.innerHTML=s.nego;btn.textContent="Fast forward: the deal closes";
+btn.onclick=function(){setStage(4);showResult(2);};}
+else{txt.innerHTML=s.won;btn.textContent="Try another example";
+btn.onclick=function(){exIndex=(exIndex+1)%3;renderExamples();startDemo(true);};}
+if(auto&&stage<2){later(function(){btn.click();},2300);}
+}
+document.querySelectorAll(".niche").forEach(function(b){
+b.onclick=function(){
+document.querySelectorAll(".niche").forEach(function(x){x.setAttribute("aria-pressed","false");});
+b.setAttribute("aria-pressed","true");
+niche=b.getAttribute("data-niche");exIndex=0;
+renderExamples();resetDemo();
+};
+});
+document.getElementById("playBtn").onclick=function(){startDemo(true);};
+document.getElementById("stepBtn").onclick=function(){startDemo(false);};
+document.getElementById("resetBtn").onclick=resetDemo;
+renderExamples();resetDemo();
+
+function inr(n){
+if(n>=100000)return "₹"+(n/100000).toFixed(n>=1000000?1:2).replace(/\.?0+$/,"")+" lakh";
+return "₹"+Math.round(n).toLocaleString("en-IN");
+}
+function calc(){
+var enq=+document.getElementById("inEnq").value,
+min=+document.getElementById("inMin").value,
+cost=+document.getElementById("inCost").value,
+sale=+document.getElementById("inSale").value,
+conv=+document.getElementById("inConv").value,
+imp=+document.getElementById("inImp").value;
+document.getElementById("oEnq").textContent=enq.toLocaleString("en-IN");
+document.getElementById("oMin").textContent=min+" min";
+document.getElementById("oCost").textContent="₹"+cost;
+document.getElementById("oSale").textContent=inr(sale);
+document.getElementById("oConv").textContent=conv+"%";
+document.getElementById("oImp").textContent="+"+imp+" points";
+var manualHrs=enq*min/60;
+var savedHrs=manualHrs*0.65;
+var savedCost=savedHrs*cost;
+var extraSales=enq*imp/100;
+var extraRev=extraSales*sale;
+document.getElementById("outHours").textContent=Math.round(savedHrs)+" hrs";
+document.getElementById("outCost").textContent=inr(savedCost);
+document.getElementById("outSales").textContent=(extraSales%1?extraSales.toFixed(1):extraSales);
+document.getElementById("outRev").textContent=inr(extraRev);
+var verdict=document.getElementById("verdict");
+if(savedHrs>=30){
+verdict.innerHTML="Yes, clearly time saving. Your team gets back <span class='hl'>about "+Math.round(savedHrs)+" hours every month</span>, roughly "+Math.max(1,Math.round(savedHrs/8))+" working days, for actual selling.";
+}else if(savedHrs>=12){
+verdict.innerHTML="Yes, moderately. About <span class='hl'>"+Math.round(savedHrs)+" hours a month</span> saved. At your volume, the bigger gain is faster replies and no missed follow ups.";
+}else{
+verdict.innerHTML="Honestly, at this volume the time saving is small, about <span class='hl'>"+Math.round(savedHrs)+" hours a month</span>. The pilot will show whether faster replies still pay for themselves in extra sales.";
+}
+document.getElementById("formula").innerHTML=
+"<b>How this is calculated:</b> "+enq.toLocaleString("en-IN")+" enquiries at "+min+" minutes each is <b>"+Math.round(manualHrs)+" staff hours a month</b> today. The system takes over about 65 percent of first replies, follow ups and record keeping, which is <b>"+Math.round(savedHrs)+" hours saved</b>. At ₹"+cost+" an hour, that is <b>"+inr(savedCost)+" a month</b>, or "+inr(savedCost*12)+" a year. Extra sales use the "+imp+" percent improvement you selected, on a current conversion of "+conv+" percent. <b>Estimates only, not a guarantee.</b> The 14 day pilot measures your real numbers.";
+}
+["inEnq","inMin","inCost","inSale","inConv","inImp"].forEach(function(id){
+document.getElementById(id).addEventListener("input",calc);
+});
+calc();
+
+function saveFile(filename,content,type){
+var blob=new Blob([content],{type:type||"text/html;charset=utf-8"});
+var url=URL.createObjectURL(blob);
+var a=document.createElement("a");
+a.href=url;a.download=filename;
+document.body.appendChild(a);a.click();a.remove();
+setTimeout(function(){URL.revokeObjectURL(url);},1500);
+}
+function downloadPage(){
+var wasPrint=document.body.classList.contains("print-mode");
+document.body.classList.remove("print-mode");
+var html="<!doctype html>\n"+document.documentElement.outerHTML;
+if(wasPrint)document.body.classList.add("print-mode");
+saveFile("leadsetu-by-sarvesh.html",html);
+}
+function offerSheetHtml(){
+var css="body{font-family:Arial,Helvetica,sans-serif;background:#f3f1ff;color:#1b1440;max-width:860px;margin:0 auto;padding:36px 24px;line-height:1.65;font-size:17px}"+
+"h1{font-size:32px;line-height:1.2;color:#1b1440;font-family:Arial,Helvetica,sans-serif;letter-spacing:-.02em}h2{font-size:22px;color:#1b1440;margin-top:32px;font-family:Arial,Helvetica,sans-serif;letter-spacing:-.02em}"+
+".eyebrow{color:#d63d6e;font-weight:bold;letter-spacing:.12em;text-transform:uppercase;font-size:13px}"+
+".lead{color:#3a3560;font-size:18px}.grid{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}"+
+".card{flex:1;min-width:230px;border:2px solid #c9c2f5;padding:20px}"+
+".card.featured{border:2px solid #f0529e}.amt{font-size:30px;font-weight:bold;color:#1b1440}"+
+".plus{color:#3a3560;font-weight:bold}ul{padding-left:20px;color:#3a3560}li{margin:6px 0}"+
+".band{background:#ffe4ec;border:2px solid #c9c2f5;padding:18px 20px;margin-top:16px}"+
+".contact{background:#1b1440;color:#fff;padding:22px;margin-top:28px}"+
+".contact p{color:#d9d5ff}.contact a{color:#ff9db0}.small{color:#7b869c;font-size:14px}";
+return "<!doctype html>\n<html lang='en'><head><meta charset='utf-8'>"+
+"<meta name='viewport' content='width=device-width, initial-scale=1'>"+
+"<title>LeadSetu Offer Sheet by Sarvesh</title><style>"+css+"</style></head><body>"+
+"<p class='eyebrow'>LeadSetu by Sarvesh</p>"+
+"<h1>Every enquiry answered in under a minute. Every lead tracked to sale.</h1>"+
+"<p class='lead'>Revenue Leak Fix, installed in 7 to 14 days, with staff training and a weekly owner report. One named person is responsible for setup and support. Replies in Telugu, Hindi, Marathi and English.</p>"+
+"<h2>What gets installed</h2><ul>"+
+"<li>Instant WhatsApp reply and qualification, live on your number</li>"+
+"<li>Scheduled follow up sequence with a clear opt out</li>"+
+"<li>Simple lead tracking board: New, Contacted, Visit Booked, Negotiation, Won or Lost</li>"+
+"<li>Owner view and a weekly report with the five hottest leads</li>"+
+"<li>Staff training in one session, plus monthly tuning and support</li></ul>"+
+"<h2>Time saving example</h2>"+
+"<p>At 300 enquiries a month and 12 staff minutes per enquiry, your team spends about 60 hours a month on first replies, follow ups and records. The system takes over about 65 percent of that work, saving roughly 39 hours a month. This is an illustrative estimate. The pilot measures your real numbers.</p>"+
+"<h2>Pricing</h2><div class='grid'>"+
+"<div class='card featured'><b>14 Day Pilot</b><div class='amt'>₹25,000</div><div class='plus'>One time. Credited against setup.</div><ul><li>First 5 founding clients</li><li>Before and after report</li><li>Testimonial and case study permission if it works</li></ul></div>"+
+"<div class='card'><b>Growth System</b><div class='amt'>₹1,25,000</div><div class='plus'>Setup, plus ₹35,000 per month</div><ul><li>Single branch or one sales team</li><li>Four languages</li><li>Weekly owner report</li></ul></div>"+
+"<div class='card'><b>Premium</b><div class='amt'>₹2,50,000</div><div class='plus'>Setup, plus ₹75,000 per month</div><ul><li>Multiple branches and teams</li><li>Branch wise reporting</li><li>Priority support</li></ul></div></div>"+
+"<div class='band'><b>Agency white label:</b> ₹60,000 setup plus ₹20,000 per month per client, or 30 percent revenue share, whichever is higher.<br><b>Outside India:</b> USD 2,500 setup plus USD 750 per month.</div>"+
+"<h2>Terms</h2><ul>"+
+"<li>50 percent advance before work begins, 50 percent on go live. Monthly fee paid monthly in advance.</li>"+
+"<li>Pilot fee credited against setup if you continue after the 14 days.</li>"+
+"<li>Installed in 7 to 14 days, subject to services, prices and lead sources being shared on time.</li>"+
+"<li>No free implementation. The free part is the 20 minute Lead Leak Audit.</li>"+
+"<li>Messages go only to people who enquired first, with a clear opt out. Fully legal messaging only.</li>"+
+"<li>Continue only if reply time and follow ups measurably improve in the pilot.</li></ul>"+
+"<div class='contact'><h2 style='color:#fff;margin-top:0'>Book a free 20 minute Lead Leak Audit</h2>"+
+"<p>WhatsApp: <a href='https://wa.me/918096047347'>+91 8096047347</a> (ID @SarvesH7753)<br>Call: +91 8096047347<br>Email: <a href='mailto:sarvesh.workkk@gmail.com'>sarvesh.workkk@gmail.com</a></p>"+
+"<p>Any business type. Any city. Clients across India and remote clients worldwide. Agency partners welcome.</p></div>"+
+"<p class='small'>LeadSetu by Sarvesh. Demo businesses and numbers shown in the full presentation are samples. Estimates are not guarantees.</p>"+
+"</body></html>";
+}
+document.getElementById("printBtn").onclick=function(){
+document.body.classList.add("print-mode");
+document.documentElement.style.scrollBehavior="auto";window.scrollTo(0,0);
+setTimeout(function(){window.scrollTo(0,0);document.documentElement.style.scrollBehavior="";},80);
+};
+document.getElementById("exitPrint").onclick=function(){
+document.body.classList.remove("print-mode");
+document.getElementById("offer").scrollIntoView();
+};
+function dlOffer(){saveFile("leadsetu-offer-sheet.html",offerSheetHtml());}
+document.getElementById("downloadOfferBtn").onclick=dlOffer;
+document.getElementById("downloadOfferBtn2").onclick=dlOffer;
+document.getElementById("downloadPageBtn").onclick=downloadPage;
+</script>
+
+<script>
+"use strict";
+var botOverlay=document.getElementById("botOverlay");
+var botChat=document.getElementById("botChat");
+var botInput=document.getElementById("botInput");
+var botBar=document.getElementById("botBar");
+var lead={}, botStep=0, botPosted=false, botFinished=false;
+var STEPS=[
+{key:"name",label:"Name",q:"Hello, I am Sarvesh booking assistant. I will ask a few quick questions and send your details to Sarvesh. What is your name?",type:"text",ph:"Your full name"},
+{key:"business",label:"Business name",q:"Thank you. What is your business name?",type:"text",ph:"Business name"},
+{key:"type",label:"Business type",q:"What type of business is it?",type:"chips",options:["Real Estate","Education / Coaching","Clinic / Healthcare","Shop / Showroom","Services","Agency","Other"]},
+{key:"city",label:"City",q:"Which city is your business in?",type:"text",ph:"City"},
+{key:"enquiries",label:"Monthly enquiries",q:"Roughly how many enquiries do you get in a month?",type:"chips",options:["Under 100","100 to 300","300 to 1000","Above 1000"]},
+{key:"phone",label:"Phone or WhatsApp",q:"Your phone or WhatsApp number, so Sarvesh can confirm with you?",type:"tel",ph:"Example: 98765 43210"},
+{key:"email",label:"Email",q:"Your email address?",type:"email",ph:"you@example.com"},
+{key:"date",label:"Preferred date",q:"Which date suits you for the free 20 minute Lead Leak Audit? Pick any day in the next 14 days.",type:"date"},
+{key:"time",label:"Preferred time",q:"What time suits you? All times are IST.",type:"chips",options:["10 AM","12 PM","3 PM","5 PM","7 PM"]},
+{key:"need",label:"Help needed",q:"Last one. What do you need help with? One or two lines is enough.",type:"textarea",ph:"Example: We get enquiries at night and reply late."}
+];
+function botScroll(){botChat.scrollTop=botChat.scrollHeight;}
+function botSay(text,cls){
+var d=document.createElement("div");d.className="bot-msg "+(cls||"bot");d.textContent=text;
+botChat.appendChild(d);botScroll();return d;
+}
+function fmtDate(iso){
+var p=iso.split("-");if(p.length!==3)return iso;
+var d=new Date(+p[0],+p[1]-1,+p[2]);
+return d.toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",year:"numeric"});
+}
+function fmtDateLong(iso){
+var p=iso.split("-");if(p.length!==3)return iso;
+var d=new Date(+p[0],+p[1]-1,+p[2]);
+return d.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+}
+function validate(step,val){
+if(!val)return "Please add this detail so Sarvesh can help you properly.";
+if(step.key==="phone"){
+var digits=val.replace(/[^0-9]/g,"");
+if(digits.length<10||digits.length>15)return "That number looks incomplete. Please enter a valid phone or WhatsApp number with at least 10 digits.";
+}
+if(step.key==="email"){
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val))return "That email looks incomplete. Please check it once, for example you@example.com.";
+}
+if(step.key==="date"){
+var today=new Date();today.setHours(0,0,0,0);
+var max=new Date(today.getTime()+14*24*60*60*1000);
+var picked=new Date(val+"T00:00:00");
+if(isNaN(picked.getTime())||picked<today||picked>max)return "Please pick a date within the next 14 days.";
+}
+return "";
+}
+function askStep(){
+botBar.style.width=Math.round(botStep/STEPS.length*100)+"%";
+if(botStep>=STEPS.length){finishBot();return;}
+var step=STEPS[botStep];
+botSay(step.q);
+botInput.innerHTML="";
+if(step.type==="chips"){
+var wrap=document.createElement("div");wrap.className="bot-chips";
+step.options.forEach(function(opt){
+var b=document.createElement("button");b.type="button";b.className="bot-chip";b.textContent=opt;
+b.onclick=function(){answerStep(opt);};
+wrap.appendChild(b);
+});
+botInput.appendChild(wrap);
+}else{
+var row=document.createElement("div");row.className="bot-row";
+var field;
+if(step.type==="textarea"){field=document.createElement("textarea");field.rows=2;}
+else{field=document.createElement("input");field.type=step.type;}
+field.placeholder=step.ph||"";field.setAttribute("aria-label",step.label);
+if(step.type==="tel")field.setAttribute("autocomplete","tel");
+if(step.type==="email")field.setAttribute("autocomplete","email");
+if(step.type==="date"){
+var today=new Date();
+var max=new Date(today.getTime()+14*24*60*60*1000);
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+field.min=iso(today);field.max=iso(max);
+}
+var btn=document.createElement("button");btn.type="button";btn.className="btn btn-amber";btn.textContent="Continue";
+btn.onclick=function(){answerStep(field.value.trim());};
+field.addEventListener("keydown",function(e){
+if(e.key==="Enter"&&step.type!=="textarea"){e.preventDefault();btn.click();}
+});
+row.appendChild(field);row.appendChild(btn);
+botInput.appendChild(row);
+setTimeout(function(){field.focus();},60);
+}
+var consent=document.createElement("p");consent.className="consent";
+consent.textContent="Step "+(botStep+1)+" of "+STEPS.length+". By sharing details you agree to be contacted about this enquiry. No spam.";
+botInput.appendChild(consent);
+botScroll();
+}
+function answerStep(val){
+var step=STEPS[botStep];
+var err=validate(step,val);
+if(err){botSay(err,"err");return;}
+lead[step.key]=val;
+botSay(step.key==="date"?fmtDate(val):val,"user");
+botStep+=1;
+setTimeout(askStep,260);
+}
+function leadLines(){
+return [
+"Hello Sarvesh, I want to book a free 20 minute Lead Leak Audit with LeadSetu.",
+"",
+"Name: "+lead.name,
+"Business name: "+lead.business,
+"Business type: "+lead.type,
+"City: "+lead.city,
+"Monthly enquiries: "+lead.enquiries,
+"Phone or WhatsApp: "+lead.phone,
+"Email: "+lead.email,
+"Preferred date: "+fmtDate(lead.date),
+"Preferred time: "+lead.time+" IST",
+"What I need help with: "+lead.need
+];
+}
+function showBotScreen(build){
+botChat.innerHTML="";
+botInput.innerHTML="";
+botInput.style.display="none";
+var screen=document.createElement("div");screen.className="bot-screen";
+build(screen);
+botChat.appendChild(screen);
+botChat.scrollTop=0;
+return screen;
+}
+function showScheduling(){
+showBotScreen(function(screen){
+var spin=document.createElement("div");spin.className="spinner";spin.setAttribute("aria-hidden","true");
+var h=document.createElement("h3");h.textContent="Scheduling your appointment...";
+var p=document.createElement("p");p.textContent="Please wait a few seconds. Your details are being saved. Please do not tap back or close this yet.";
+screen.appendChild(spin);screen.appendChild(h);screen.appendChild(p);
+});
+}
+function showSuccess(){
+showBotScreen(function(screen){
+var tick=document.createElement("div");tick.className="tick";tick.textContent="✓";tick.setAttribute("aria-hidden","true");
+var h=document.createElement("h3");h.textContent="Your appointment is scheduled";
+var when=document.createElement("p");when.className="when";
+when.textContent=fmtDateLong(lead.date)+" at "+lead.time+" IST with Sarvesh.";
+var p=document.createElement("p");
+p.textContent="Sarvesh will message you on WhatsApp to confirm your time. If you do not hear back within a few hours, tap the WhatsApp link below and press send. Your details are already filled in.";
+screen.appendChild(tick);screen.appendChild(h);screen.appendChild(when);screen.appendChild(p);
+var summary=document.createElement("div");summary.className="mini-summary";
+var rows=[["Name",lead.name],["Business",lead.business],["Need",lead.need]];
+var dl=document.createElement("dl");
+rows.forEach(function(r){
+var dt=document.createElement("dt");dt.textContent=r[0];
+var dd=document.createElement("dd");dd.textContent=r[1];
+dl.appendChild(dt);dl.appendChild(dd);
+});
+summary.appendChild(dl);screen.appendChild(summary);
+var done=document.createElement("button");done.type="button";done.className="btn btn-amber done-btn";
+done.textContent="Done";done.onclick=closeBot;
+screen.appendChild(done);
+var links=document.createElement("div");links.className="small-links";
+var change=document.createElement("a");change.target="_blank";change.rel="noopener";
+change.href="https://wa.me/918096047347?text="+encodeURIComponent(leadLines().join("\n"));
+change.textContent="Send my details on WhatsApp for faster confirmation";
+var again=document.createElement("button");again.type="button";again.textContent="Start again";
+again.onclick=openBot;
+links.appendChild(change);links.appendChild(again);
+screen.appendChild(links);
+done.focus();
+});
+}
+function showSaveFailed(){
+showBotScreen(function(screen){
+var h=document.createElement("h3");h.textContent="We could not save your details";
+var p=document.createElement("p");
+p.textContent="Your device looks offline, so your details have not been sent yet. Please check your internet connection and tap Try saving again, or tap below to send them on WhatsApp. Your details are already filled in the message, just press send.";
+screen.appendChild(h);screen.appendChild(p);
+var wa=document.createElement("a");wa.className="btn btn-amber done-btn";wa.target="_blank";wa.rel="noopener";
+wa.href="https://wa.me/918096047347?text="+encodeURIComponent(leadLines().join("\n"));
+wa.textContent="Send my details on WhatsApp";
+screen.appendChild(wa);
+var retry=document.createElement("button");retry.type="button";retry.className="btn btn-ghost done-btn";
+retry.textContent="Try saving again";
+retry.onclick=function(){botPosted=false;showScheduling();postLead();};
+screen.appendChild(retry);
+});
+}
+function postLead(){
+if(botPosted)return;botPosted=true;
+if(!LEAD_ENDPOINT_URL){showSaveFailed();return;}
+var fields={
+submissionId:"LS-"+Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,8),
+submittedAt:new Date().toISOString(),
+name:lead.name,
+business:lead.business,businessName:lead.business,
+type:lead.type,businessType:lead.type,
+city:lead.city,
+enquiries:lead.enquiries,monthlyEnquiries:lead.enquiries,
+phone:lead.phone,email:lead.email,
+date:lead.date,preferredDate:fmtDate(lead.date),
+time:lead.time+" IST",preferredTime:lead.time+" IST",
+need:lead.need,source:"LeadSetu website booking assistant"
+};
+var params=new URLSearchParams();
+Object.keys(fields).forEach(function(k){params.append(k,fields[k]);});
+var body=params.toString();
+/* Send once only. The Google receiver saves the sheet row and sends the
+   email before it replies, and that reply can be slow or blocked by the
+   browser even when saving worked. The old code gave up after 15 seconds,
+   sent the booking again (duplicate rows and emails), then wrongly showed
+   "We could not save your details" for bookings that had saved fine.
+   So: never abort, never auto retry, and never treat a slow, blocked or
+   missing reply as a failure. The browser cannot read Google reply here
+   in any case, so waiting for it only produced false failure screens.
+   The one real failure is a device that is offline before sending: then
+   nothing was sent, so showing the failure screen and letting the person
+   retry or use WhatsApp is safe and creates no duplicate.
+   The success screen says Sarvesh will confirm on WhatsApp and keeps a
+   WhatsApp link with the full details, so a lead can still reach Sarvesh
+   even if saving ever truly fails. */
+if(navigator.onLine===false){botPosted=false;showSaveFailed();return;}
+var settled=false;
+var graceTimer=setTimeout(succeed,9000);
+function succeed(){if(settled)return;settled=true;clearTimeout(graceTimer);showSuccess();}
+try{
+fetch(LEAD_ENDPOINT_URL,{
+method:"POST",
+mode:"no-cors",
+redirect:"follow",
+keepalive:true,
+headers:{"Content-Type":"application/x-www-form-urlencoded;charset=UTF-8"},
+body:body
+}).then(succeed).catch(succeed);
+}catch(e){
+succeed();
+}
+}
+function finishBot(){
+if(botFinished)return;botFinished=true;
+botBar.style.width="100%";
+showScheduling();
+postLead();
+}
+function openBot(){
+lead={};botStep=0;botPosted=false;botFinished=false;
+botChat.innerHTML="";botInput.innerHTML="";botInput.style.display="";
+botOverlay.classList.add("open");
+document.body.style.overflow="hidden";
+askStep();
+}
+function closeBot(){
+botOverlay.classList.remove("open");
+document.body.style.overflow="";
+}
+document.querySelectorAll(".talk-open").forEach(function(b){b.onclick=openBot;});
+document.getElementById("botClose").onclick=closeBot;
+botOverlay.addEventListener("click",function(e){if(e.target===botOverlay)closeBot();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeBot();});
+</script>
+<script>
+"use strict";
+var tryBtn=document.getElementById("tryDemoBtn");if(tryBtn){tryBtn.addEventListener("click",function(){setTimeout(function(){if(typeof startDemo==="function")startDemo(true);},500);});}
+document.querySelectorAll("[data-card-niche]").forEach(function(card){
+card.addEventListener("click",function(){
+var target=document.querySelector('.niche[data-niche="'+card.getAttribute("data-card-niche")+'"]');
+if(target)target.click();
+document.getElementById("demo").scrollIntoView({behavior:"smooth",block:"start"});
+setTimeout(function(){if(typeof startDemo==="function")startDemo(true);},450);
+});
+});
+</script>
+</body>
+</html>
